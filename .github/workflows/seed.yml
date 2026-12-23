@@ -1,0 +1,28 @@
+name: Seed composition prompts
+
+# 瞬間英作文のお題(prisma/compositionPrompts.json)を本番DBに反映する。
+# お題ファイルがpushされたときに自動実行。手動実行も可能。
+on:
+  push:
+    branches: [master]
+    paths: ["prisma/compositionPrompts.json"]
+  workflow_dispatch:
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Seed database
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: npm run seed

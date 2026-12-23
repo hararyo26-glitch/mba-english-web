@@ -47,6 +47,16 @@ const CATEGORY_LABELS: Record<string, string> = {
   daily_plans: "日常会話・予定調整",
   daily_travel: "日常会話・旅行",
   daily_dining: "日常会話・食事と買い物",
+  biz_communication: "ビジネス・メール/会議",
+  consulting_client: "コンサル・クライアント対応",
+  project_management: "プロジェクト管理",
+  team_leadership: "マネジメント",
+  strategy_marketing: "戦略・マーケティング",
+  finance_accounting: "財務・会計",
+  networking_career: "ネットワーキング・キャリア",
+  sustainability: "サステナビリティ",
+  sports_business: "スポーツビジネス",
+  urban_development: "まちづくり",
 };
 
 const MODE_LABELS: Record<CompositionMode, string> = {

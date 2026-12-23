@@ -4435,5 +4435,7278 @@
         "explanation": "入りにくい、予約が取りにくい。"
       }
     ]
+  },
+  {
+    "id": "biz-communication-001",
+    "category": "biz_communication",
+    "jp_text": "お時間のあるときに、添付の資料をご確認いただけますか。",
+    "model_answers": [
+      "Could you take a look at the attached file when you have a moment?",
+      "When you get a chance, would you mind reviewing the attachment?"
+    ],
+    "expressions": [
+      {
+        "phrase": "when you have a moment",
+        "explanation": "お手すきの際に"
+      },
+      {
+        "phrase": "attached file",
+        "explanation": "添付ファイル"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-001",
+    "category": "consulting_client",
+    "jp_text": "まず、御社が一番お困りの点を教えていただけますか。",
+    "model_answers": [
+      "To start, could you tell us what your biggest pain point is?"
+    ],
+    "expressions": [
+      {
+        "phrase": "pain point",
+        "explanation": "悩みの種"
+      }
+    ]
+  },
+  {
+    "id": "project-management-001",
+    "category": "project_management",
+    "jp_text": "全体として、計画どおりに進んでいます。",
+    "model_answers": [
+      "Overall, we're on track.",
+      "On the whole, things are going according to plan."
+    ],
+    "expressions": [
+      {
+        "phrase": "on track",
+        "explanation": "順調で"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-001",
+    "category": "team_leadership",
+    "jp_text": "最近、仕事の調子はどうですか。",
+    "model_answers": [
+      "How have things been at work lately?"
+    ],
+    "expressions": [
+      {
+        "phrase": "lately",
+        "explanation": "最近"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-001",
+    "category": "strategy_marketing",
+    "jp_text": "この市場は、すでに飽和状態です。",
+    "model_answers": [
+      "This market is already saturated."
+    ],
+    "expressions": [
+      {
+        "phrase": "saturated",
+        "explanation": "飽和した"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-001",
+    "category": "finance_accounting",
+    "jp_text": "この投資は、何年で回収できますか。",
+    "model_answers": [
+      "How long will it take to recover this investment?",
+      "What's the payback period?"
+    ],
+    "expressions": [
+      {
+        "phrase": "payback period",
+        "explanation": "回収期間"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-001",
+    "category": "networking_career",
+    "jp_text": "はじめまして。お噂はかねがね伺っています。",
+    "model_answers": [
+      "Nice to meet you. I've heard a lot about you."
+    ],
+    "expressions": [
+      {
+        "phrase": "hear a lot about",
+        "explanation": "噂はかねがね"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-001",
+    "category": "sustainability",
+    "jp_text": "脱炭素は、もはやコストではなく競争力の問題です。",
+    "model_answers": [
+      "Decarbonisation is no longer just a cost but a matter of competitiveness."
+    ],
+    "expressions": [
+      {
+        "phrase": "decarbonisation",
+        "explanation": "脱炭素"
+      },
+      {
+        "phrase": "a matter of",
+        "explanation": "〜の問題"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-001",
+    "category": "sports_business",
+    "jp_text": "放映権料が、リーグの収益を支えています。",
+    "model_answers": [
+      "Broadcasting rights underpin the league's revenue."
+    ],
+    "expressions": [
+      {
+        "phrase": "broadcasting rights",
+        "explanation": "放映権"
+      },
+      {
+        "phrase": "underpin",
+        "explanation": "支える"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-001",
+    "category": "urban_development",
+    "jp_text": "駅前の再開発が進んでいます。",
+    "model_answers": [
+      "The area in front of the station is being redeveloped."
+    ],
+    "expressions": [
+      {
+        "phrase": "redevelop",
+        "explanation": "再開発する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-002",
+    "category": "biz_communication",
+    "jp_text": "先ほどのメールの件で、一点補足させてください。",
+    "model_answers": [
+      "Let me add one point to my earlier email.",
+      "I'd like to follow up on my earlier email with one clarification."
+    ],
+    "expressions": [
+      {
+        "phrase": "follow up on",
+        "explanation": "〜について続報を送る"
+      },
+      {
+        "phrase": "clarification",
+        "explanation": "補足説明"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-002",
+    "category": "consulting_client",
+    "jp_text": "本日のゴールは、論点の優先順位をすり合わせることです。",
+    "model_answers": [
+      "Our goal today is to align on which issues to prioritise."
+    ],
+    "expressions": [
+      {
+        "phrase": "align on",
+        "explanation": "〜について認識を合わせる"
+      }
+    ]
+  },
+  {
+    "id": "project-management-002",
+    "category": "project_management",
+    "jp_text": "予定より2週間遅れています。",
+    "model_answers": [
+      "We're two weeks behind schedule."
+    ],
+    "expressions": [
+      {
+        "phrase": "behind schedule",
+        "explanation": "遅れて"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-002",
+    "category": "team_leadership",
+    "jp_text": "何か困っていることはありませんか。",
+    "model_answers": [
+      "Is there anything you're struggling with?"
+    ],
+    "expressions": [
+      {
+        "phrase": "struggle with",
+        "explanation": "苦労する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-002",
+    "category": "strategy_marketing",
+    "jp_text": "差別化できる要素は何でしょうか。",
+    "model_answers": [
+      "What could set us apart?"
+    ],
+    "expressions": [
+      {
+        "phrase": "set apart",
+        "explanation": "際立たせる"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-002",
+    "category": "finance_accounting",
+    "jp_text": "売上は前年比で8%増えました。",
+    "model_answers": [
+      "Sales were up eight percent year on year."
+    ],
+    "expressions": [
+      {
+        "phrase": "year on year",
+        "explanation": "前年比"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-002",
+    "category": "networking_career",
+    "jp_text": "普段はどんなお仕事をされているのですか。",
+    "model_answers": [
+      "What does your work involve day to day?"
+    ],
+    "expressions": [
+      {
+        "phrase": "involve",
+        "explanation": "含む"
+      },
+      {
+        "phrase": "day to day",
+        "explanation": "日々の"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-002",
+    "category": "sustainability",
+    "jp_text": "2050年までに、実質ゼロを目指しています。",
+    "model_answers": [
+      "We aim to reach net zero by 2050."
+    ],
+    "expressions": [
+      {
+        "phrase": "net zero",
+        "explanation": "実質排出ゼロ"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-002",
+    "category": "sports_business",
+    "jp_text": "観客動員は、過去最高を記録しました。",
+    "model_answers": [
+      "Attendance hit an all-time high."
+    ],
+    "expressions": [
+      {
+        "phrase": "attendance",
+        "explanation": "観客数"
+      },
+      {
+        "phrase": "all-time high",
+        "explanation": "過去最高"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-002",
+    "category": "urban_development",
+    "jp_text": "人口減少を前提に、まちを設計すべきです。",
+    "model_answers": [
+      "We should plan cities on the assumption that the population will shrink."
+    ],
+    "expressions": [
+      {
+        "phrase": "on the assumption that",
+        "explanation": "〜を前提に"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-003",
+    "category": "biz_communication",
+    "jp_text": "ご返信が遅くなり、申し訳ありません。",
+    "model_answers": [
+      "Sorry for the late reply.",
+      "Apologies for the delay in getting back to you."
+    ],
+    "expressions": [
+      {
+        "phrase": "get back to",
+        "explanation": "返事をする"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-003",
+    "category": "consulting_client",
+    "jp_text": "仮説としては、課題は営業体制にあると見ています。",
+    "model_answers": [
+      "Our hypothesis is that the problem lies in the sales organisation."
+    ],
+    "expressions": [
+      {
+        "phrase": "hypothesis",
+        "explanation": "仮説"
+      },
+      {
+        "phrase": "lie in",
+        "explanation": "〜にある"
+      }
+    ]
+  },
+  {
+    "id": "project-management-003",
+    "category": "project_management",
+    "jp_text": "遅れを取り戻すために、何が必要ですか。",
+    "model_answers": [
+      "What do we need to do to catch up?"
+    ],
+    "expressions": [
+      {
+        "phrase": "catch up",
+        "explanation": "遅れを取り戻す"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-003",
+    "category": "team_leadership",
+    "jp_text": "今回の資料は、とてもよくできていました。",
+    "model_answers": [
+      "You did a really good job on this deck."
+    ],
+    "expressions": [
+      {
+        "phrase": "do a good job on",
+        "explanation": "〜をうまくやる"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-003",
+    "category": "strategy_marketing",
+    "jp_text": "ターゲット顧客を、もっと絞り込むべきです。",
+    "model_answers": [
+      "We should define our target customers more narrowly."
+    ],
+    "expressions": [
+      {
+        "phrase": "narrowly",
+        "explanation": "狭く"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-003",
+    "category": "finance_accounting",
+    "jp_text": "営業利益率が、2ポイント低下しました。",
+    "model_answers": [
+      "The operating margin fell by two points."
+    ],
+    "expressions": [
+      {
+        "phrase": "operating margin",
+        "explanation": "営業利益率"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-003",
+    "category": "networking_career",
+    "jp_text": "日本ではコンサルティング会社で働いています。",
+    "model_answers": [
+      "I work for a consulting firm in Japan."
+    ],
+    "expressions": [
+      {
+        "phrase": "consulting firm",
+        "explanation": "コンサルティング会社"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-003",
+    "category": "sustainability",
+    "jp_text": "排出量の大半は、取引先で発生しています。",
+    "model_answers": [
+      "Most of the emissions come from the supply chain."
+    ],
+    "expressions": [
+      {
+        "phrase": "emissions",
+        "explanation": "排出量"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-003",
+    "category": "sports_business",
+    "jp_text": "若い世代のファンが減っています。",
+    "model_answers": [
+      "The league is losing younger fans."
+    ],
+    "expressions": [
+      {
+        "phrase": "lose fans",
+        "explanation": "ファンを失う"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-003",
+    "category": "urban_development",
+    "jp_text": "中心市街地の空洞化が深刻です。",
+    "model_answers": [
+      "The hollowing out of town centres is serious."
+    ],
+    "expressions": [
+      {
+        "phrase": "hollow out",
+        "explanation": "空洞化する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-004",
+    "category": "biz_communication",
+    "jp_text": "念のため、認識に齟齬がないか確認させてください。",
+    "model_answers": [
+      "Just to make sure we're on the same page, let me confirm a few things."
+    ],
+    "expressions": [
+      {
+        "phrase": "be on the same page",
+        "explanation": "認識が合っている"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-004",
+    "category": "consulting_client",
+    "jp_text": "現場の方にもヒアリングさせていただけませんか。",
+    "model_answers": [
+      "Would it be possible to interview some people on the front line?"
+    ],
+    "expressions": [
+      {
+        "phrase": "front line",
+        "explanation": "現場"
+      }
+    ]
+  },
+  {
+    "id": "project-management-004",
+    "category": "project_management",
+    "jp_text": "この作業がボトルネックになっています。",
+    "model_answers": [
+      "This task has become the bottleneck."
+    ],
+    "expressions": [
+      {
+        "phrase": "bottleneck",
+        "explanation": "ボトルネック"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-004",
+    "category": "team_leadership",
+    "jp_text": "一つ、改善できる点を伝えてもいいですか。",
+    "model_answers": [
+      "Can I share one thing you could improve?"
+    ],
+    "expressions": [
+      {
+        "phrase": "improve",
+        "explanation": "改善する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-004",
+    "category": "strategy_marketing",
+    "jp_text": "価格競争に巻き込まれるのは避けたいです。",
+    "model_answers": [
+      "We want to avoid getting drawn into a price war."
+    ],
+    "expressions": [
+      {
+        "phrase": "get drawn into",
+        "explanation": "巻き込まれる"
+      },
+      {
+        "phrase": "price war",
+        "explanation": "価格競争"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-004",
+    "category": "finance_accounting",
+    "jp_text": "固定費の負担が重くなっています。",
+    "model_answers": [
+      "Fixed costs are weighing on us."
+    ],
+    "expressions": [
+      {
+        "phrase": "weigh on",
+        "explanation": "重荷になる"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-004",
+    "category": "networking_career",
+    "jp_text": "今は会社の派遣で、MBAに来ています。",
+    "model_answers": [
+      "I'm doing an MBA sponsored by my company."
+    ],
+    "expressions": [
+      {
+        "phrase": "sponsored by",
+        "explanation": "〜の支援を受けて"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-004",
+    "category": "sustainability",
+    "jp_text": "まず、自社の排出量を把握する必要があります。",
+    "model_answers": [
+      "First, we need to measure our own emissions."
+    ],
+    "expressions": [
+      {
+        "phrase": "measure",
+        "explanation": "測定する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-004",
+    "category": "sports_business",
+    "jp_text": "試合を見ない層に、どう届けるかが課題です。",
+    "model_answers": [
+      "The challenge is how to reach people who don't watch games."
+    ],
+    "expressions": [
+      {
+        "phrase": "reach",
+        "explanation": "届ける"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-004",
+    "category": "urban_development",
+    "jp_text": "空き家の活用が課題になっています。",
+    "model_answers": [
+      "Making use of vacant homes has become an issue."
+    ],
+    "expressions": [
+      {
+        "phrase": "vacant",
+        "explanation": "空いた"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-005",
+    "category": "biz_communication",
+    "jp_text": "音声が途切れているようです。もう一度お願いできますか。",
+    "model_answers": [
+      "You're breaking up a bit. Could you say that again?",
+      "I think your audio cut out. Could you repeat that?"
+    ],
+    "expressions": [
+      {
+        "phrase": "break up",
+        "explanation": "音声が途切れる"
+      },
+      {
+        "phrase": "cut out",
+        "explanation": "切れる"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-005",
+    "category": "consulting_client",
+    "jp_text": "それは症状であって、根本原因ではないと考えます。",
+    "model_answers": [
+      "I'd say that's a symptom rather than the root cause."
+    ],
+    "expressions": [
+      {
+        "phrase": "root cause",
+        "explanation": "根本原因"
+      }
+    ]
+  },
+  {
+    "id": "project-management-005",
+    "category": "project_management",
+    "jp_text": "締め切りには、何とか間に合いそうです。",
+    "model_answers": [
+      "It looks like we'll just about make the deadline."
+    ],
+    "expressions": [
+      {
+        "phrase": "just about",
+        "explanation": "何とか"
+      },
+      {
+        "phrase": "make the deadline",
+        "explanation": "締切に間に合う"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-005",
+    "category": "team_leadership",
+    "jp_text": "結論を先に述べると、もっと伝わります。",
+    "model_answers": [
+      "Your message would land better if you led with the conclusion."
+    ],
+    "expressions": [
+      {
+        "phrase": "land",
+        "explanation": "伝わる、響く"
+      },
+      {
+        "phrase": "lead with",
+        "explanation": "最初に出す"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-005",
+    "category": "strategy_marketing",
+    "jp_text": "顧客は、何にお金を払っているのでしょうか。",
+    "model_answers": [
+      "What are customers actually paying for?"
+    ],
+    "expressions": [
+      {
+        "phrase": "pay for",
+        "explanation": "対価を払う"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-005",
+    "category": "finance_accounting",
+    "jp_text": "損益分岐点はどこですか。",
+    "model_answers": [
+      "Where's the break-even point?"
+    ],
+    "expressions": [
+      {
+        "phrase": "break-even point",
+        "explanation": "損益分岐点"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-005",
+    "category": "networking_career",
+    "jp_text": "卒業後は、今の会社に戻る予定です。",
+    "model_answers": [
+      "I'll be going back to my company after graduation."
+    ],
+    "expressions": [
+      {
+        "phrase": "go back to",
+        "explanation": "戻る"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-005",
+    "category": "sustainability",
+    "jp_text": "目標はありますが、道筋が描けていません。",
+    "model_answers": [
+      "We have a target but no clear path to get there."
+    ],
+    "expressions": [
+      {
+        "phrase": "path",
+        "explanation": "道筋"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-005",
+    "category": "sports_business",
+    "jp_text": "スタジアムを、試合日以外も使える場にします。",
+    "model_answers": [
+      "We'll turn the stadium into a venue people use on non-match days too."
+    ],
+    "expressions": [
+      {
+        "phrase": "turn A into B",
+        "explanation": "AをBに変える"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-005",
+    "category": "urban_development",
+    "jp_text": "歩いて暮らせるまちを目指します。",
+    "model_answers": [
+      "We're aiming for a walkable city."
+    ],
+    "expressions": [
+      {
+        "phrase": "walkable",
+        "explanation": "歩いて暮らせる"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-006",
+    "category": "biz_communication",
+    "jp_text": "ミュートになっているようですよ。",
+    "model_answers": [
+      "I think you're on mute."
+    ],
+    "expressions": [
+      {
+        "phrase": "be on mute",
+        "explanation": "ミュートになっている"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-006",
+    "category": "consulting_client",
+    "jp_text": "御社の状況に合わせて、提案を組み直します。",
+    "model_answers": [
+      "We'll rework the proposal to fit your situation."
+    ],
+    "expressions": [
+      {
+        "phrase": "rework",
+        "explanation": "作り直す"
+      }
+    ]
+  },
+  {
+    "id": "project-management-006",
+    "category": "project_management",
+    "jp_text": "優先順位を見直す必要があります。",
+    "model_answers": [
+      "We need to reprioritise."
+    ],
+    "expressions": [
+      {
+        "phrase": "reprioritise",
+        "explanation": "優先順位を付け直す"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-006",
+    "category": "team_leadership",
+    "jp_text": "失敗しても構わないので、やってみてください。",
+    "model_answers": [
+      "Give it a go. It's fine if it doesn't work out."
+    ],
+    "expressions": [
+      {
+        "phrase": "Give it a go",
+        "explanation": "やってみる"
+      },
+      {
+        "phrase": "work out",
+        "explanation": "うまくいく"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-006",
+    "category": "strategy_marketing",
+    "jp_text": "先行者利益は、長くは続きません。",
+    "model_answers": [
+      "First-mover advantage doesn't last long."
+    ],
+    "expressions": [
+      {
+        "phrase": "first-mover advantage",
+        "explanation": "先行者優位"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-006",
+    "category": "finance_accounting",
+    "jp_text": "黒字でも、資金繰りが苦しいことはあります。",
+    "model_answers": [
+      "A profitable company can still run short of cash."
+    ],
+    "expressions": [
+      {
+        "phrase": "run short of",
+        "explanation": "不足する"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-006",
+    "category": "networking_career",
+    "jp_text": "専門は、サステナビリティとまちづくりです。",
+    "model_answers": [
+      "I specialise in sustainability and urban development."
+    ],
+    "expressions": [
+      {
+        "phrase": "specialise in",
+        "explanation": "専門とする"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-006",
+    "category": "sustainability",
+    "jp_text": "再生可能エネルギーの調達を増やします。",
+    "model_answers": [
+      "We'll procure more renewable energy."
+    ],
+    "expressions": [
+      {
+        "phrase": "procure",
+        "explanation": "調達する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-006",
+    "category": "sports_business",
+    "jp_text": "命名権の契約を結びました。",
+    "model_answers": [
+      "We've signed a naming rights deal."
+    ],
+    "expressions": [
+      {
+        "phrase": "naming rights",
+        "explanation": "命名権"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-006",
+    "category": "urban_development",
+    "jp_text": "都市機能を、中心部に集約します。",
+    "model_answers": [
+      "We'll concentrate urban functions in the centre."
+    ],
+    "expressions": [
+      {
+        "phrase": "concentrate",
+        "explanation": "集約する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-007",
+    "category": "biz_communication",
+    "jp_text": "画面を共有しますので、少々お待ちください。",
+    "model_answers": [
+      "Let me share my screen. Bear with me for a second."
+    ],
+    "expressions": [
+      {
+        "phrase": "Bear with me",
+        "explanation": "少々お待ちください"
+      },
+      {
+        "phrase": "share one's screen",
+        "explanation": "画面共有する"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-007",
+    "category": "consulting_client",
+    "jp_text": "正直に申し上げて、この目標はかなり野心的です。",
+    "model_answers": [
+      "To be frank, this target is quite ambitious."
+    ],
+    "expressions": [
+      {
+        "phrase": "To be frank",
+        "explanation": "率直に言うと"
+      }
+    ]
+  },
+  {
+    "id": "project-management-007",
+    "category": "project_management",
+    "jp_text": "この件の担当は誰ですか。",
+    "model_answers": [
+      "Who's taking the lead on this?",
+      "Who owns this?"
+    ],
+    "expressions": [
+      {
+        "phrase": "take the lead",
+        "explanation": "主担当になる"
+      },
+      {
+        "phrase": "own",
+        "explanation": "責任を持つ"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-007",
+    "category": "team_leadership",
+    "jp_text": "この仕事は、あなたに任せたいと思っています。",
+    "model_answers": [
+      "I'd like to hand this one over to you."
+    ],
+    "expressions": [
+      {
+        "phrase": "hand over",
+        "explanation": "任せる"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-007",
+    "category": "strategy_marketing",
+    "jp_text": "参入障壁が低いのが弱点です。",
+    "model_answers": [
+      "The weakness is that barriers to entry are low."
+    ],
+    "expressions": [
+      {
+        "phrase": "barriers to entry",
+        "explanation": "参入障壁"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-007",
+    "category": "finance_accounting",
+    "jp_text": "運転資本を圧縮する必要があります。",
+    "model_answers": [
+      "We need to reduce working capital."
+    ],
+    "expressions": [
+      {
+        "phrase": "working capital",
+        "explanation": "運転資本"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-007",
+    "category": "networking_career",
+    "jp_text": "この業界に入ったきっかけは何ですか。",
+    "model_answers": [
+      "What got you into this industry?"
+    ],
+    "expressions": [
+      {
+        "phrase": "get someone into",
+        "explanation": "〜に入るきっかけになる"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-007",
+    "category": "sustainability",
+    "jp_text": "これは見せかけの環境対応だと批判されかねません。",
+    "model_answers": [
+      "This could be criticised as greenwashing."
+    ],
+    "expressions": [
+      {
+        "phrase": "greenwashing",
+        "explanation": "見せかけの環境配慮"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-007",
+    "category": "sports_business",
+    "jp_text": "スポンサーは、露出以上の価値を求めています。",
+    "model_answers": [
+      "Sponsors want more than just exposure."
+    ],
+    "expressions": [
+      {
+        "phrase": "exposure",
+        "explanation": "露出"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-007",
+    "category": "urban_development",
+    "jp_text": "公共交通の維持が難しくなっています。",
+    "model_answers": [
+      "It's getting harder to sustain public transport."
+    ],
+    "expressions": [
+      {
+        "phrase": "sustain",
+        "explanation": "維持する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-008",
+    "category": "biz_communication",
+    "jp_text": "私の画面は見えていますか。",
+    "model_answers": [
+      "Can everyone see my screen?",
+      "Is my screen coming through?"
+    ],
+    "expressions": [
+      {
+        "phrase": "come through",
+        "explanation": "ちゃんと届く"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-008",
+    "category": "consulting_client",
+    "jp_text": "追加の分析は、今回の契約範囲の外になります。",
+    "model_answers": [
+      "The additional analysis would fall outside the scope of this engagement."
+    ],
+    "expressions": [
+      {
+        "phrase": "fall outside the scope",
+        "explanation": "範囲外である"
+      },
+      {
+        "phrase": "engagement",
+        "explanation": "(コンサルの)案件"
+      }
+    ]
+  },
+  {
+    "id": "project-management-008",
+    "category": "project_management",
+    "jp_text": "私が引き取ります。",
+    "model_answers": [
+      "I'll take that on.",
+      "Leave it with me."
+    ],
+    "expressions": [
+      {
+        "phrase": "take on",
+        "explanation": "引き受ける"
+      },
+      {
+        "phrase": "Leave it with me",
+        "explanation": "任せてください"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-008",
+    "category": "team_leadership",
+    "jp_text": "必要なら、いつでも相談してください。",
+    "model_answers": [
+      "My door is always open if you need to talk."
+    ],
+    "expressions": [
+      {
+        "phrase": "My door is always open",
+        "explanation": "いつでも相談に乗る"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-008",
+    "category": "strategy_marketing",
+    "jp_text": "当社の堀は、顧客との関係です。",
+    "model_answers": [
+      "Our moat is our relationship with customers."
+    ],
+    "expressions": [
+      {
+        "phrase": "moat",
+        "explanation": "競争上の堀"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-008",
+    "category": "finance_accounting",
+    "jp_text": "在庫が膨らんでいるのが気になります。",
+    "model_answers": [
+      "I'm worried about the build-up of inventory."
+    ],
+    "expressions": [
+      {
+        "phrase": "build-up",
+        "explanation": "積み上がり"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-008",
+    "category": "networking_career",
+    "jp_text": "ぜひ一度、お話を聞かせてください。",
+    "model_answers": [
+      "I'd love to hear more about your experience sometime."
+    ],
+    "expressions": [
+      {
+        "phrase": "sometime",
+        "explanation": "いつか"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-008",
+    "category": "sustainability",
+    "jp_text": "情報開示の基準は、国によって異なります。",
+    "model_answers": [
+      "Disclosure standards differ from country to country."
+    ],
+    "expressions": [
+      {
+        "phrase": "disclosure",
+        "explanation": "開示"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-008",
+    "category": "sports_business",
+    "jp_text": "地域密着が、クラブの土台です。",
+    "model_answers": [
+      "Deep local roots are the foundation of the club."
+    ],
+    "expressions": [
+      {
+        "phrase": "local roots",
+        "explanation": "地域への根付き"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-008",
+    "category": "urban_development",
+    "jp_text": "自家用車がないと、生活できません。",
+    "model_answers": [
+      "You can't get by without a car."
+    ],
+    "expressions": [
+      {
+        "phrase": "get by",
+        "explanation": "何とか暮らす"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-009",
+    "category": "biz_communication",
+    "jp_text": "次の予定があるので、ここで失礼します。",
+    "model_answers": [
+      "I have another call, so I'll have to drop off here."
+    ],
+    "expressions": [
+      {
+        "phrase": "drop off",
+        "explanation": "(通話から)抜ける"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-009",
+    "category": "consulting_client",
+    "jp_text": "いただいたデータに、いくつか欠損がありました。",
+    "model_answers": [
+      "We found a few gaps in the data you shared."
+    ],
+    "expressions": [
+      {
+        "phrase": "gap",
+        "explanation": "欠落"
+      }
+    ]
+  },
+  {
+    "id": "project-management-009",
+    "category": "project_management",
+    "jp_text": "誰かに手伝ってもらえると助かります。",
+    "model_answers": [
+      "I could use an extra pair of hands."
+    ],
+    "expressions": [
+      {
+        "phrase": "an extra pair of hands",
+        "explanation": "もう一人の手"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-009",
+    "category": "team_leadership",
+    "jp_text": "次の半年で、何に挑戦したいですか。",
+    "model_answers": [
+      "What would you like to take on over the next six months?"
+    ],
+    "expressions": [
+      {
+        "phrase": "take on",
+        "explanation": "挑戦する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-009",
+    "category": "strategy_marketing",
+    "jp_text": "主力事業が、伸び悩んでいます。",
+    "model_answers": [
+      "Growth in our core business has stalled."
+    ],
+    "expressions": [
+      {
+        "phrase": "stall",
+        "explanation": "停滞する"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-009",
+    "category": "finance_accounting",
+    "jp_text": "売掛金の回収が遅れています。",
+    "model_answers": [
+      "We're slow to collect our receivables."
+    ],
+    "expressions": [
+      {
+        "phrase": "receivables",
+        "explanation": "売掛金"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-009",
+    "category": "networking_career",
+    "jp_text": "30分ほど、お時間をいただけないでしょうか。",
+    "model_answers": [
+      "Would you be open to a thirty-minute chat?"
+    ],
+    "expressions": [
+      {
+        "phrase": "be open to",
+        "explanation": "応じてもよいと思う"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-009",
+    "category": "sustainability",
+    "jp_text": "投資家は、開示の質を見ています。",
+    "model_answers": [
+      "Investors are looking at the quality of disclosure."
+    ],
+    "expressions": [
+      {
+        "phrase": "look at",
+        "explanation": "注目する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-009",
+    "category": "sports_business",
+    "jp_text": "勝敗に左右されない収益源が必要です。",
+    "model_answers": [
+      "We need revenue that doesn't depend on results."
+    ],
+    "expressions": [
+      {
+        "phrase": "results",
+        "explanation": "勝敗"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-009",
+    "category": "urban_development",
+    "jp_text": "住民の合意を得るには、時間がかかります。",
+    "model_answers": [
+      "It takes time to get residents on board."
+    ],
+    "expressions": [
+      {
+        "phrase": "get on board",
+        "explanation": "賛同を得る"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-010",
+    "category": "biz_communication",
+    "jp_text": "木曜の午後でしたら調整できます。",
+    "model_answers": [
+      "I can make Thursday afternoon work.",
+      "Thursday afternoon would work for me."
+    ],
+    "expressions": [
+      {
+        "phrase": "make ... work",
+        "explanation": "〜の都合をつける"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-010",
+    "category": "consulting_client",
+    "jp_text": "次回までに、打ち手の選択肢を3案お持ちします。",
+    "model_answers": [
+      "We'll bring three options for action to the next meeting."
+    ],
+    "expressions": [
+      {
+        "phrase": "options",
+        "explanation": "選択肢"
+      }
+    ]
+  },
+  {
+    "id": "project-management-010",
+    "category": "project_management",
+    "jp_text": "先方の回答待ちで、作業が止まっています。",
+    "model_answers": [
+      "We're stuck waiting for their reply."
+    ],
+    "expressions": [
+      {
+        "phrase": "be stuck",
+        "explanation": "行き詰まっている"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-010",
+    "category": "team_leadership",
+    "jp_text": "あなたの強みは、顧客の懐に入る力です。",
+    "model_answers": [
+      "Your strength is your ability to earn clients' trust."
+    ],
+    "expressions": [
+      {
+        "phrase": "earn trust",
+        "explanation": "信頼を得る"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-010",
+    "category": "strategy_marketing",
+    "jp_text": "次の成長の柱を探しています。",
+    "model_answers": [
+      "We're looking for our next growth engine."
+    ],
+    "expressions": [
+      {
+        "phrase": "growth engine",
+        "explanation": "成長の原動力"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-010",
+    "category": "finance_accounting",
+    "jp_text": "この割引率は、高すぎるのではないでしょうか。",
+    "model_answers": [
+      "Isn't this discount rate too high?"
+    ],
+    "expressions": [
+      {
+        "phrase": "discount rate",
+        "explanation": "割引率"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-010",
+    "category": "networking_career",
+    "jp_text": "共通の知人から紹介されました。",
+    "model_answers": [
+      "A mutual friend suggested I get in touch with you."
+    ],
+    "expressions": [
+      {
+        "phrase": "mutual",
+        "explanation": "共通の"
+      },
+      {
+        "phrase": "get in touch",
+        "explanation": "連絡を取る"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-010",
+    "category": "sustainability",
+    "jp_text": "排出に価格がつけば、判断は変わります。",
+    "model_answers": [
+      "Putting a price on carbon would change the calculation."
+    ],
+    "expressions": [
+      {
+        "phrase": "put a price on",
+        "explanation": "価格をつける"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-010",
+    "category": "sports_business",
+    "jp_text": "選手の年俸が、経営を圧迫しています。",
+    "model_answers": [
+      "Player wages are squeezing the club's finances."
+    ],
+    "expressions": [
+      {
+        "phrase": "squeeze",
+        "explanation": "圧迫する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-010",
+    "category": "urban_development",
+    "jp_text": "反対の声にも、丁寧に向き合うべきです。",
+    "model_answers": [
+      "We should engage carefully with those who object."
+    ],
+    "expressions": [
+      {
+        "phrase": "engage with",
+        "explanation": "向き合う"
+      },
+      {
+        "phrase": "object",
+        "explanation": "反対する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-011",
+    "category": "biz_communication",
+    "jp_text": "打ち合わせを30分後ろ倒しにできますか。",
+    "model_answers": [
+      "Could we push the meeting back by thirty minutes?"
+    ],
+    "expressions": [
+      {
+        "phrase": "push back",
+        "explanation": "後ろ倒しにする"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-011",
+    "category": "consulting_client",
+    "jp_text": "経営層の方々は、何を一番気にされていますか。",
+    "model_answers": [
+      "What is top of mind for your leadership team?"
+    ],
+    "expressions": [
+      {
+        "phrase": "top of mind",
+        "explanation": "最も気にかけている"
+      }
+    ]
+  },
+  {
+    "id": "project-management-011",
+    "category": "project_management",
+    "jp_text": "現時点で、大きな問題はありません。",
+    "model_answers": [
+      "There are no major issues at this stage."
+    ],
+    "expressions": [
+      {
+        "phrase": "at this stage",
+        "explanation": "現段階で"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-011",
+    "category": "team_leadership",
+    "jp_text": "期待している役割を、改めて伝えます。",
+    "model_answers": [
+      "Let me spell out what I expect from your role."
+    ],
+    "expressions": [
+      {
+        "phrase": "spell out",
+        "explanation": "明確に述べる"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-011",
+    "category": "strategy_marketing",
+    "jp_text": "既存事業との相乗効果が見込めます。",
+    "model_answers": [
+      "We can expect synergies with our existing business."
+    ],
+    "expressions": [
+      {
+        "phrase": "synergy",
+        "explanation": "相乗効果"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-011",
+    "category": "finance_accounting",
+    "jp_text": "正味現在価値がプラスなら、投資すべきです。",
+    "model_answers": [
+      "If the net present value is positive, we should invest."
+    ],
+    "expressions": [
+      {
+        "phrase": "net present value",
+        "explanation": "正味現在価値"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-011",
+    "category": "networking_career",
+    "jp_text": "LinkedInでつながってもいいですか。",
+    "model_answers": [
+      "May I connect with you on LinkedIn?"
+    ],
+    "expressions": [
+      {
+        "phrase": "connect with",
+        "explanation": "つながる"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-011",
+    "category": "sustainability",
+    "jp_text": "排出権の購入に頼りすぎるべきではありません。",
+    "model_answers": [
+      "We shouldn't rely too heavily on buying carbon credits."
+    ],
+    "expressions": [
+      {
+        "phrase": "carbon credit",
+        "explanation": "排出権"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-011",
+    "category": "sports_business",
+    "jp_text": "移籍金が高騰しています。",
+    "model_answers": [
+      "Transfer fees have been soaring."
+    ],
+    "expressions": [
+      {
+        "phrase": "soar",
+        "explanation": "急騰する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-011",
+    "category": "urban_development",
+    "jp_text": "官民連携で進める方式を検討しています。",
+    "model_answers": [
+      "We're considering a public-private partnership."
+    ],
+    "expressions": [
+      {
+        "phrase": "public-private partnership",
+        "explanation": "官民連携"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-012",
+    "category": "biz_communication",
+    "jp_text": "来週の定例を前倒しさせていただけないでしょうか。",
+    "model_answers": [
+      "Would it be possible to move next week's regular meeting forward?"
+    ],
+    "expressions": [
+      {
+        "phrase": "move forward",
+        "explanation": "前倒しする"
+      },
+      {
+        "phrase": "regular meeting",
+        "explanation": "定例"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-012",
+    "category": "consulting_client",
+    "jp_text": "他社の事例をそのまま当てはめるのは危険です。",
+    "model_answers": [
+      "It would be risky to apply another company's approach as it is."
+    ],
+    "expressions": [
+      {
+        "phrase": "as it is",
+        "explanation": "そのまま"
+      }
+    ]
+  },
+  {
+    "id": "project-management-012",
+    "category": "project_management",
+    "jp_text": "早めにリスクを共有しておきます。",
+    "model_answers": [
+      "I want to flag a risk early."
+    ],
+    "expressions": [
+      {
+        "phrase": "flag",
+        "explanation": "注意喚起する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-012",
+    "category": "team_leadership",
+    "jp_text": "答えを教える前に、あなたの考えを聞かせてください。",
+    "model_answers": [
+      "Before I give you my answer, what do you think?"
+    ],
+    "expressions": [
+      {
+        "phrase": "Before",
+        "explanation": "〜する前に"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-012",
+    "category": "strategy_marketing",
+    "jp_text": "自前でやるか、提携するかを決める必要があります。",
+    "model_answers": [
+      "We need to decide whether to build it ourselves or partner with someone."
+    ],
+    "expressions": [
+      {
+        "phrase": "whether to A or B",
+        "explanation": "AかBか"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-012",
+    "category": "finance_accounting",
+    "jp_text": "為替の影響を除くと、実質は横ばいです。",
+    "model_answers": [
+      "Excluding currency effects, performance was flat."
+    ],
+    "expressions": [
+      {
+        "phrase": "Excluding",
+        "explanation": "〜を除くと"
+      },
+      {
+        "phrase": "flat",
+        "explanation": "横ばい"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-012",
+    "category": "networking_career",
+    "jp_text": "名刺を切らしてしまいました。",
+    "model_answers": [
+      "I've run out of business cards."
+    ],
+    "expressions": [
+      {
+        "phrase": "run out of",
+        "explanation": "切らす"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-012",
+    "category": "sustainability",
+    "jp_text": "環境と利益は、両立できると考えます。",
+    "model_answers": [
+      "I believe sustainability and profit can go hand in hand."
+    ],
+    "expressions": [
+      {
+        "phrase": "go hand in hand",
+        "explanation": "両立する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-012",
+    "category": "sports_business",
+    "jp_text": "リーグ内の戦力均衡をどう保つかが論点です。",
+    "model_answers": [
+      "The question is how to maintain competitive balance in the league."
+    ],
+    "expressions": [
+      {
+        "phrase": "competitive balance",
+        "explanation": "戦力均衡"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-012",
+    "category": "urban_development",
+    "jp_text": "自治体の財政には、余裕がありません。",
+    "model_answers": [
+      "Local governments have little financial headroom."
+    ],
+    "expressions": [
+      {
+        "phrase": "headroom",
+        "explanation": "余力"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-013",
+    "category": "biz_communication",
+    "jp_text": "この件は、関係者をCCに入れておきます。",
+    "model_answers": [
+      "I'll copy the relevant people in on this."
+    ],
+    "expressions": [
+      {
+        "phrase": "copy someone in",
+        "explanation": "CCに入れる"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-013",
+    "category": "consulting_client",
+    "jp_text": "まずは小さく試して、効果を検証しませんか。",
+    "model_answers": [
+      "How about starting small and testing whether it works?"
+    ],
+    "expressions": [
+      {
+        "phrase": "start small",
+        "explanation": "小さく始める"
+      }
+    ]
+  },
+  {
+    "id": "project-management-013",
+    "category": "project_management",
+    "jp_text": "最悪の場合に備えて、代替案を用意しましょう。",
+    "model_answers": [
+      "Let's prepare a backup plan in case the worst happens."
+    ],
+    "expressions": [
+      {
+        "phrase": "backup plan",
+        "explanation": "代替案"
+      },
+      {
+        "phrase": "in case",
+        "explanation": "〜に備えて"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-013",
+    "category": "team_leadership",
+    "jp_text": "無理をしていませんか。",
+    "model_answers": [
+      "Are you pushing yourself too hard?"
+    ],
+    "expressions": [
+      {
+        "phrase": "push oneself",
+        "explanation": "無理をする"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-013",
+    "category": "strategy_marketing",
+    "jp_text": "買収は、時間を買う手段です。",
+    "model_answers": [
+      "An acquisition is a way to buy time."
+    ],
+    "expressions": [
+      {
+        "phrase": "acquisition",
+        "explanation": "買収"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-013",
+    "category": "finance_accounting",
+    "jp_text": "円安が、利益を押し上げました。",
+    "model_answers": [
+      "The weak yen boosted profits."
+    ],
+    "expressions": [
+      {
+        "phrase": "boost",
+        "explanation": "押し上げる"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-013",
+    "category": "networking_career",
+    "jp_text": "先ほどの講演、とても興味深く拝聴しました。",
+    "model_answers": [
+      "I really enjoyed your talk just now."
+    ],
+    "expressions": [
+      {
+        "phrase": "talk",
+        "explanation": "講演"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-013",
+    "category": "sustainability",
+    "jp_text": "短期的には、負担が増えます。",
+    "model_answers": [
+      "In the short term, the burden will increase."
+    ],
+    "expressions": [
+      {
+        "phrase": "burden",
+        "explanation": "負担"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-013",
+    "category": "sports_business",
+    "jp_text": "昇降格の仕組みは、投資リスクを高めます。",
+    "model_answers": [
+      "Promotion and relegation increase the risk for investors."
+    ],
+    "expressions": [
+      {
+        "phrase": "relegation",
+        "explanation": "降格"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-013",
+    "category": "urban_development",
+    "jp_text": "民間の資金を呼び込みたいです。",
+    "model_answers": [
+      "We want to attract private investment."
+    ],
+    "expressions": [
+      {
+        "phrase": "attract",
+        "explanation": "呼び込む"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-014",
+    "category": "biz_communication",
+    "jp_text": "詳しい担当者におつなぎします。",
+    "model_answers": [
+      "Let me connect you with the person who knows this best.",
+      "I'll loop in the right person."
+    ],
+    "expressions": [
+      {
+        "phrase": "loop in",
+        "explanation": "議論に加える"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-014",
+    "category": "consulting_client",
+    "jp_text": "社内の合意形成が、最大のハードルになりそうです。",
+    "model_answers": [
+      "Building internal consensus is likely to be the biggest hurdle."
+    ],
+    "expressions": [
+      {
+        "phrase": "build consensus",
+        "explanation": "合意を形成する"
+      },
+      {
+        "phrase": "hurdle",
+        "explanation": "障壁"
+      }
+    ]
+  },
+  {
+    "id": "project-management-014",
+    "category": "project_management",
+    "jp_text": "スコープを絞れば、期日は守れます。",
+    "model_answers": [
+      "If we narrow the scope, we can meet the deadline."
+    ],
+    "expressions": [
+      {
+        "phrase": "narrow the scope",
+        "explanation": "範囲を絞る"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-014",
+    "category": "team_leadership",
+    "jp_text": "今週は早めに帰ってください。",
+    "model_answers": [
+      "Please head home early this week."
+    ],
+    "expressions": [
+      {
+        "phrase": "head home",
+        "explanation": "帰宅する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-014",
+    "category": "strategy_marketing",
+    "jp_text": "統合後の運営こそ、難しいところです。",
+    "model_answers": [
+      "The hard part is the post-merger integration."
+    ],
+    "expressions": [
+      {
+        "phrase": "post-merger integration",
+        "explanation": "合併後の統合"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-014",
+    "category": "finance_accounting",
+    "jp_text": "一時的な要因が含まれています。",
+    "model_answers": [
+      "It includes some one-off items."
+    ],
+    "expressions": [
+      {
+        "phrase": "one-off",
+        "explanation": "一時的な"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-014",
+    "category": "networking_career",
+    "jp_text": "一つ質問してもよろしいでしょうか。",
+    "model_answers": [
+      "Do you mind if I ask you a question?"
+    ],
+    "expressions": [
+      {
+        "phrase": "Do you mind if",
+        "explanation": "〜してもよいですか"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-014",
+    "category": "sustainability",
+    "jp_text": "規制を先取りすれば、有利になります。",
+    "model_answers": [
+      "Getting ahead of regulation gives you an edge."
+    ],
+    "expressions": [
+      {
+        "phrase": "get ahead of",
+        "explanation": "先回りする"
+      },
+      {
+        "phrase": "edge",
+        "explanation": "優位"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-014",
+    "category": "sports_business",
+    "jp_text": "海外からの投資が、相次いでいます。",
+    "model_answers": [
+      "Foreign investment keeps pouring in."
+    ],
+    "expressions": [
+      {
+        "phrase": "pour in",
+        "explanation": "流れ込む"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-014",
+    "category": "urban_development",
+    "jp_text": "建てて終わりではなく、運営が勝負です。",
+    "model_answers": [
+      "Building it isn't the end. Running it is what counts."
+    ],
+    "expressions": [
+      {
+        "phrase": "what counts",
+        "explanation": "肝心なこと"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-015",
+    "category": "biz_communication",
+    "jp_text": "山田を代わりに出席させてもよろしいでしょうか。",
+    "model_answers": [
+      "Would it be all right if Yamada attended in my place?"
+    ],
+    "expressions": [
+      {
+        "phrase": "in my place",
+        "explanation": "私の代わりに"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-015",
+    "category": "consulting_client",
+    "jp_text": "その点は、私どもの説明が不十分でした。",
+    "model_answers": [
+      "We didn't explain that clearly enough."
+    ],
+    "expressions": [
+      {
+        "phrase": "clearly enough",
+        "explanation": "十分に明確に"
+      }
+    ]
+  },
+  {
+    "id": "project-management-015",
+    "category": "project_management",
+    "jp_text": "手戻りが発生しないようにしたいです。",
+    "model_answers": [
+      "I'd like to avoid having to redo anything."
+    ],
+    "expressions": [
+      {
+        "phrase": "redo",
+        "explanation": "やり直す"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-015",
+    "category": "team_leadership",
+    "jp_text": "チームの雰囲気が少し重いように感じます。",
+    "model_answers": [
+      "The mood in the team feels a bit heavy."
+    ],
+    "expressions": [
+      {
+        "phrase": "mood",
+        "explanation": "雰囲気"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-015",
+    "category": "strategy_marketing",
+    "jp_text": "競合の動きを、注視しておきましょう。",
+    "model_answers": [
+      "Let's keep a close eye on what our competitors are doing."
+    ],
+    "expressions": [
+      {
+        "phrase": "keep a close eye on",
+        "explanation": "注視する"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-015",
+    "category": "finance_accounting",
+    "jp_text": "予算を超過しそうです。",
+    "model_answers": [
+      "We're likely to go over budget."
+    ],
+    "expressions": [
+      {
+        "phrase": "go over budget",
+        "explanation": "予算超過する"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-015",
+    "category": "networking_career",
+    "jp_text": "日本市場にご関心はありますか。",
+    "model_answers": [
+      "Are you interested in the Japanese market at all?"
+    ],
+    "expressions": [
+      {
+        "phrase": "at all",
+        "explanation": "少しでも"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-015",
+    "category": "sustainability",
+    "jp_text": "欧州の規制は、日本企業にも影響します。",
+    "model_answers": [
+      "EU regulation affects Japanese companies too."
+    ],
+    "expressions": [
+      {
+        "phrase": "affect",
+        "explanation": "影響する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-015",
+    "category": "sports_business",
+    "jp_text": "配信サービスが、勢力図を変えています。",
+    "model_answers": [
+      "Streaming services are reshaping the landscape."
+    ],
+    "expressions": [
+      {
+        "phrase": "reshape",
+        "explanation": "作り替える"
+      },
+      {
+        "phrase": "landscape",
+        "explanation": "勢力図"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-015",
+    "category": "urban_development",
+    "jp_text": "にぎわいを、どう測ればよいでしょうか。",
+    "model_answers": [
+      "How should we measure how lively an area is?"
+    ],
+    "expressions": [
+      {
+        "phrase": "lively",
+        "explanation": "にぎわいのある"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-016",
+    "category": "biz_communication",
+    "jp_text": "本日中にドラフトをお送りします。",
+    "model_answers": [
+      "I'll send you a draft by the end of the day.",
+      "You'll have a draft from me by close of business."
+    ],
+    "expressions": [
+      {
+        "phrase": "by the end of the day",
+        "explanation": "本日中に"
+      },
+      {
+        "phrase": "close of business",
+        "explanation": "終業時刻"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-016",
+    "category": "consulting_client",
+    "jp_text": "ご期待に沿えるよう、進め方を見直します。",
+    "model_answers": [
+      "We'll revisit our approach to make sure we meet your expectations."
+    ],
+    "expressions": [
+      {
+        "phrase": "revisit",
+        "explanation": "見直す"
+      },
+      {
+        "phrase": "meet expectations",
+        "explanation": "期待に応える"
+      }
+    ]
+  },
+  {
+    "id": "project-management-016",
+    "category": "project_management",
+    "jp_text": "まず、作業を分解して見積もりましょう。",
+    "model_answers": [
+      "Let's break the work down and estimate each part."
+    ],
+    "expressions": [
+      {
+        "phrase": "break down",
+        "explanation": "分解する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-016",
+    "category": "team_leadership",
+    "jp_text": "意見が違うのは、むしろ歓迎です。",
+    "model_answers": [
+      "I actually welcome different views."
+    ],
+    "expressions": [
+      {
+        "phrase": "welcome",
+        "explanation": "歓迎する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-016",
+    "category": "strategy_marketing",
+    "jp_text": "代替品の脅威を軽視してはいけません。",
+    "model_answers": [
+      "We mustn't overlook the threat of substitutes."
+    ],
+    "expressions": [
+      {
+        "phrase": "substitute",
+        "explanation": "代替品"
+      },
+      {
+        "phrase": "overlook",
+        "explanation": "見落とす"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-016",
+    "category": "finance_accounting",
+    "jp_text": "今期の見通しを下方修正します。",
+    "model_answers": [
+      "We're revising this year's outlook downwards."
+    ],
+    "expressions": [
+      {
+        "phrase": "outlook",
+        "explanation": "見通し"
+      },
+      {
+        "phrase": "revise downwards",
+        "explanation": "下方修正する"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-016",
+    "category": "networking_career",
+    "jp_text": "もし日本にいらっしゃる際は、ご案内します。",
+    "model_answers": [
+      "If you ever come to Japan, I'd be happy to show you around."
+    ],
+    "expressions": [
+      {
+        "phrase": "show around",
+        "explanation": "案内する"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-016",
+    "category": "sustainability",
+    "jp_text": "循環型の事業モデルに移行すべきです。",
+    "model_answers": [
+      "We should move towards a circular business model."
+    ],
+    "expressions": [
+      {
+        "phrase": "circular",
+        "explanation": "循環型の"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-016",
+    "category": "sports_business",
+    "jp_text": "来場体験を高めることが先決です。",
+    "model_answers": [
+      "Improving the matchday experience should come first."
+    ],
+    "expressions": [
+      {
+        "phrase": "matchday",
+        "explanation": "試合日"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-016",
+    "category": "urban_development",
+    "jp_text": "地価の上昇で、住民が住めなくなる恐れがあります。",
+    "model_answers": [
+      "Rising land prices could push residents out."
+    ],
+    "expressions": [
+      {
+        "phrase": "push out",
+        "explanation": "追い出す"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-017",
+    "category": "biz_communication",
+    "jp_text": "金曜までにご回答いただけると助かります。",
+    "model_answers": [
+      "It would be great if you could get back to us by Friday."
+    ],
+    "expressions": [
+      {
+        "phrase": "It would be great if",
+        "explanation": "〜していただけると助かります"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-017",
+    "category": "consulting_client",
+    "jp_text": "最終的に判断されるのは御社です。",
+    "model_answers": [
+      "Ultimately, the decision is yours."
+    ],
+    "expressions": [
+      {
+        "phrase": "Ultimately",
+        "explanation": "最終的には"
+      }
+    ]
+  },
+  {
+    "id": "project-management-017",
+    "category": "project_management",
+    "jp_text": "来週には、たたき台をお見せできます。",
+    "model_answers": [
+      "I can show you a rough draft next week."
+    ],
+    "expressions": [
+      {
+        "phrase": "rough draft",
+        "explanation": "たたき台"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-017",
+    "category": "team_leadership",
+    "jp_text": "発言していない人の意見も聞きたいです。",
+    "model_answers": [
+      "I'd love to hear from those who haven't spoken yet."
+    ],
+    "expressions": [
+      {
+        "phrase": "hear from",
+        "explanation": "〜の意見を聞く"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-017",
+    "category": "strategy_marketing",
+    "jp_text": "サプライヤーの交渉力が強まっています。",
+    "model_answers": [
+      "Suppliers are gaining bargaining power."
+    ],
+    "expressions": [
+      {
+        "phrase": "bargaining power",
+        "explanation": "交渉力"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-017",
+    "category": "finance_accounting",
+    "jp_text": "コスト削減だけでは、限界があります。",
+    "model_answers": [
+      "There's a limit to what cost cutting can achieve."
+    ],
+    "expressions": [
+      {
+        "phrase": "there's a limit to",
+        "explanation": "〜には限界がある"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-017",
+    "category": "networking_career",
+    "jp_text": "お会いできてよかったです。また連絡します。",
+    "model_answers": [
+      "It was great meeting you. I'll be in touch."
+    ],
+    "expressions": [
+      {
+        "phrase": "be in touch",
+        "explanation": "連絡する"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-017",
+    "category": "sustainability",
+    "jp_text": "使い捨てを減らす仕組みが必要です。",
+    "model_answers": [
+      "We need systems that cut down on single-use items."
+    ],
+    "expressions": [
+      {
+        "phrase": "cut down on",
+        "explanation": "減らす"
+      },
+      {
+        "phrase": "single-use",
+        "explanation": "使い捨ての"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-017",
+    "category": "sports_business",
+    "jp_text": "チケットの価格を、需要に応じて変えています。",
+    "model_answers": [
+      "We adjust ticket prices according to demand."
+    ],
+    "expressions": [
+      {
+        "phrase": "according to",
+        "explanation": "〜に応じて"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-017",
+    "category": "urban_development",
+    "jp_text": "高級化と地域の活力は、紙一重です。",
+    "model_answers": [
+      "There's a fine line between regeneration and gentrification."
+    ],
+    "expressions": [
+      {
+        "phrase": "a fine line",
+        "explanation": "紙一重"
+      },
+      {
+        "phrase": "gentrification",
+        "explanation": "高級化による住民の入れ替わり"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-018",
+    "category": "biz_communication",
+    "jp_text": "行き違いでしたら、ご容赦ください。",
+    "model_answers": [
+      "If our messages crossed, please disregard this."
+    ],
+    "expressions": [
+      {
+        "phrase": "disregard",
+        "explanation": "無視する、読み飛ばす"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-018",
+    "category": "consulting_client",
+    "jp_text": "私どもからは、B案をお勧めします。",
+    "model_answers": [
+      "We would recommend Option B."
+    ],
+    "expressions": [
+      {
+        "phrase": "recommend",
+        "explanation": "推奨する"
+      }
+    ]
+  },
+  {
+    "id": "project-management-018",
+    "category": "project_management",
+    "jp_text": "この部分は、まだ固まっていません。",
+    "model_answers": [
+      "This part isn't finalised yet."
+    ],
+    "expressions": [
+      {
+        "phrase": "finalise",
+        "explanation": "確定する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-018",
+    "category": "team_leadership",
+    "jp_text": "全員が同じ方向を向く必要があります。",
+    "model_answers": [
+      "We all need to be pulling in the same direction."
+    ],
+    "expressions": [
+      {
+        "phrase": "pull in the same direction",
+        "explanation": "足並みをそろえる"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-018",
+    "category": "strategy_marketing",
+    "jp_text": "ブランドの認知度は高いのですが、購入につながっていません。",
+    "model_answers": [
+      "Brand awareness is high, but it isn't translating into sales."
+    ],
+    "expressions": [
+      {
+        "phrase": "translate into",
+        "explanation": "〜につながる"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-018",
+    "category": "finance_accounting",
+    "jp_text": "借入で調達するか、増資するかが論点です。",
+    "model_answers": [
+      "The question is whether to raise debt or equity."
+    ],
+    "expressions": [
+      {
+        "phrase": "raise",
+        "explanation": "調達する"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-018",
+    "category": "networking_career",
+    "jp_text": "先日はお時間をいただき、ありがとうございました。",
+    "model_answers": [
+      "Thank you for making time for me the other day."
+    ],
+    "expressions": [
+      {
+        "phrase": "make time",
+        "explanation": "時間を作る"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-018",
+    "category": "sustainability",
+    "jp_text": "回収の費用を、誰が負担するのでしょうか。",
+    "model_answers": [
+      "Who's going to bear the cost of collection?"
+    ],
+    "expressions": [
+      {
+        "phrase": "bear the cost",
+        "explanation": "費用を負担する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-018",
+    "category": "sports_business",
+    "jp_text": "年間シートの更新率が下がりました。",
+    "model_answers": [
+      "The season ticket renewal rate has dropped."
+    ],
+    "expressions": [
+      {
+        "phrase": "renewal rate",
+        "explanation": "更新率"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-018",
+    "category": "urban_development",
+    "jp_text": "ロンドンの再開発は、参考になります。",
+    "model_answers": [
+      "London's regeneration projects are a useful reference."
+    ],
+    "expressions": [
+      {
+        "phrase": "regeneration",
+        "explanation": "再生"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-019",
+    "category": "biz_communication",
+    "jp_text": "先日お願いした件、その後いかがでしょうか。",
+    "model_answers": [
+      "I'm just following up on the request I sent the other day.",
+      "Any update on what I asked about the other day?"
+    ],
+    "expressions": [
+      {
+        "phrase": "follow up",
+        "explanation": "その後を確認する"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-019",
+    "category": "consulting_client",
+    "jp_text": "その懸念はもっともだと思います。",
+    "model_answers": [
+      "That's a completely legitimate concern."
+    ],
+    "expressions": [
+      {
+        "phrase": "legitimate",
+        "explanation": "もっともな"
+      }
+    ]
+  },
+  {
+    "id": "project-management-019",
+    "category": "project_management",
+    "jp_text": "進捗は、毎週金曜に共有してください。",
+    "model_answers": [
+      "Please share a progress update every Friday."
+    ],
+    "expressions": [
+      {
+        "phrase": "progress update",
+        "explanation": "進捗報告"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-019",
+    "category": "team_leadership",
+    "jp_text": "権限を移譲するのは、思ったより難しいです。",
+    "model_answers": [
+      "Delegating is harder than I expected."
+    ],
+    "expressions": [
+      {
+        "phrase": "delegate",
+        "explanation": "任せる"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-019",
+    "category": "strategy_marketing",
+    "jp_text": "離脱しているのは、どの段階ですか。",
+    "model_answers": [
+      "At which stage are we losing people?"
+    ],
+    "expressions": [
+      {
+        "phrase": "lose",
+        "explanation": "離脱される"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-019",
+    "category": "finance_accounting",
+    "jp_text": "資本コストを上回るリターンが必要です。",
+    "model_answers": [
+      "We need returns above the cost of capital."
+    ],
+    "expressions": [
+      {
+        "phrase": "cost of capital",
+        "explanation": "資本コスト"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-019",
+    "category": "networking_career",
+    "jp_text": "伺ったお話は、大変参考になりました。",
+    "model_answers": [
+      "What you told me was really insightful."
+    ],
+    "expressions": [
+      {
+        "phrase": "insightful",
+        "explanation": "示唆に富む"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-019",
+    "category": "sustainability",
+    "jp_text": "消費者は、環境に配慮した商品に追加で払うでしょうか。",
+    "model_answers": [
+      "Will consumers pay a premium for greener products?"
+    ],
+    "expressions": [
+      {
+        "phrase": "pay a premium",
+        "explanation": "割増で払う"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-019",
+    "category": "sports_business",
+    "jp_text": "ファンのデータを活用しきれていません。",
+    "model_answers": [
+      "We aren't making full use of our fan data."
+    ],
+    "expressions": [
+      {
+        "phrase": "make full use of",
+        "explanation": "十分活用する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-019",
+    "category": "urban_development",
+    "jp_text": "用途を混在させると、人の流れが生まれます。",
+    "model_answers": [
+      "Mixing uses brings people through at all hours."
+    ],
+    "expressions": [
+      {
+        "phrase": "mixed use",
+        "explanation": "用途の混在"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-020",
+    "category": "biz_communication",
+    "jp_text": "添付を忘れましたので、再送します。",
+    "model_answers": [
+      "I forgot the attachment, so I'm resending it."
+    ],
+    "expressions": [
+      {
+        "phrase": "resend",
+        "explanation": "再送する"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-020",
+    "category": "consulting_client",
+    "jp_text": "背景を少し詳しく教えていただけますか。",
+    "model_answers": [
+      "Could you give me a bit more context?"
+    ],
+    "expressions": [
+      {
+        "phrase": "context",
+        "explanation": "背景"
+      }
+    ]
+  },
+  {
+    "id": "project-management-020",
+    "category": "project_management",
+    "jp_text": "どこで詰まっているのか教えてください。",
+    "model_answers": [
+      "Tell me where you're getting stuck."
+    ],
+    "expressions": [
+      {
+        "phrase": "get stuck",
+        "explanation": "詰まる"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-020",
+    "category": "team_leadership",
+    "jp_text": "細かく管理しすぎないようにしています。",
+    "model_answers": [
+      "I try not to micromanage."
+    ],
+    "expressions": [
+      {
+        "phrase": "micromanage",
+        "explanation": "細部まで管理する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-020",
+    "category": "strategy_marketing",
+    "jp_text": "新規獲得より、既存顧客の維持が効率的です。",
+    "model_answers": [
+      "Retaining customers is more efficient than acquiring new ones."
+    ],
+    "expressions": [
+      {
+        "phrase": "retain",
+        "explanation": "維持する"
+      },
+      {
+        "phrase": "acquire",
+        "explanation": "獲得する"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-020",
+    "category": "finance_accounting",
+    "jp_text": "株主からは、資本効率の改善を求められています。",
+    "model_answers": [
+      "Shareholders are pushing us to use capital more efficiently."
+    ],
+    "expressions": [
+      {
+        "phrase": "push someone to",
+        "explanation": "〜するよう迫る"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-020",
+    "category": "networking_career",
+    "jp_text": "何かお役に立てることがあれば、言ってください。",
+    "model_answers": [
+      "If there's anything I can do to help, just let me know."
+    ],
+    "expressions": [
+      {
+        "phrase": "let me know",
+        "explanation": "知らせて"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-020",
+    "category": "sustainability",
+    "jp_text": "意識と行動の間には、隔たりがあります。",
+    "model_answers": [
+      "There's a gap between what people say and what they buy."
+    ],
+    "expressions": [
+      {
+        "phrase": "gap between",
+        "explanation": "〜の隔たり"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-020",
+    "category": "sports_business",
+    "jp_text": "グッズ販売は、まだ伸びる余地があります。",
+    "model_answers": [
+      "There's still room to grow merchandise sales."
+    ],
+    "expressions": [
+      {
+        "phrase": "merchandise",
+        "explanation": "グッズ"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-020",
+    "category": "urban_development",
+    "jp_text": "公園は、費用ではなく資産です。",
+    "model_answers": [
+      "A park is an asset, not a cost."
+    ],
+    "expressions": [
+      {
+        "phrase": "asset",
+        "explanation": "資産"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-021",
+    "category": "biz_communication",
+    "jp_text": "不在のため、返信が遅れる可能性があります。",
+    "model_answers": [
+      "I'm out of the office, so my replies may be delayed."
+    ],
+    "expressions": [
+      {
+        "phrase": "out of the office",
+        "explanation": "不在"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-021",
+    "category": "consulting_client",
+    "jp_text": "ここまでで、違和感のある点はありますか。",
+    "model_answers": [
+      "Is there anything so far that doesn't feel right to you?"
+    ],
+    "expressions": [
+      {
+        "phrase": "so far",
+        "explanation": "ここまで"
+      }
+    ]
+  },
+  {
+    "id": "project-management-021",
+    "category": "project_management",
+    "jp_text": "工数を少し甘く見積もっていました。",
+    "model_answers": [
+      "We underestimated the effort required."
+    ],
+    "expressions": [
+      {
+        "phrase": "underestimate",
+        "explanation": "過小評価する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-021",
+    "category": "team_leadership",
+    "jp_text": "まず、心理的安全性を高めたいです。",
+    "model_answers": [
+      "First, I want to build psychological safety."
+    ],
+    "expressions": [
+      {
+        "phrase": "psychological safety",
+        "explanation": "心理的安全性"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-021",
+    "category": "strategy_marketing",
+    "jp_text": "顧客単価を上げる余地があります。",
+    "model_answers": [
+      "There's room to increase spend per customer."
+    ],
+    "expressions": [
+      {
+        "phrase": "room to",
+        "explanation": "〜の余地"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-021",
+    "category": "finance_accounting",
+    "jp_text": "配当を増やすべきでしょうか。",
+    "model_answers": [
+      "Should we increase the dividend?"
+    ],
+    "expressions": [
+      {
+        "phrase": "dividend",
+        "explanation": "配当"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-021",
+    "category": "networking_career",
+    "jp_text": "将来、一緒に仕事ができるといいですね。",
+    "model_answers": [
+      "I hope we get to work together someday."
+    ],
+    "expressions": [
+      {
+        "phrase": "get to",
+        "explanation": "〜する機会を得る"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-021",
+    "category": "sustainability",
+    "jp_text": "人権への配慮も、調達の条件になっています。",
+    "model_answers": [
+      "Respect for human rights is now a procurement requirement."
+    ],
+    "expressions": [
+      {
+        "phrase": "procurement",
+        "explanation": "調達"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-021",
+    "category": "sports_business",
+    "jp_text": "大型大会の経済効果は、過大に見積もられがちです。",
+    "model_answers": [
+      "The economic impact of major events tends to be overestimated."
+    ],
+    "expressions": [
+      {
+        "phrase": "tend to",
+        "explanation": "〜しがちだ"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-021",
+    "category": "urban_development",
+    "jp_text": "水辺の空間を、もっと開くべきです。",
+    "model_answers": [
+      "We should open up the waterfront."
+    ],
+    "expressions": [
+      {
+        "phrase": "open up",
+        "explanation": "開放する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-022",
+    "category": "biz_communication",
+    "jp_text": "要点を3つにまとめてお送りします。",
+    "model_answers": [
+      "I'll send you a summary in three key points."
+    ],
+    "expressions": [
+      {
+        "phrase": "summary",
+        "explanation": "要約"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-022",
+    "category": "consulting_client",
+    "jp_text": "役員会の前に、一度すり合わせの場を頂けますか。",
+    "model_answers": [
+      "Could we have a quick alignment session before the board meeting?"
+    ],
+    "expressions": [
+      {
+        "phrase": "board meeting",
+        "explanation": "役員会"
+      }
+    ]
+  },
+  {
+    "id": "project-management-022",
+    "category": "project_management",
+    "jp_text": "人手が足りないのが正直なところです。",
+    "model_answers": [
+      "The truth is, we're short-staffed."
+    ],
+    "expressions": [
+      {
+        "phrase": "short-staffed",
+        "explanation": "人手不足で"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-022",
+    "category": "team_leadership",
+    "jp_text": "彼の成長には目を見張るものがあります。",
+    "model_answers": [
+      "His growth has been remarkable."
+    ],
+    "expressions": [
+      {
+        "phrase": "remarkable",
+        "explanation": "目覚ましい"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-022",
+    "category": "strategy_marketing",
+    "jp_text": "定額課金モデルに移行すべきか検討中です。",
+    "model_answers": [
+      "We're considering whether to shift to a subscription model."
+    ],
+    "expressions": [
+      {
+        "phrase": "shift to",
+        "explanation": "移行する"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-022",
+    "category": "finance_accounting",
+    "jp_text": "この企業価値の評価は、楽観的すぎます。",
+    "model_answers": [
+      "This valuation is too optimistic."
+    ],
+    "expressions": [
+      {
+        "phrase": "valuation",
+        "explanation": "企業価値評価"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-022",
+    "category": "networking_career",
+    "jp_text": "今までの経歴を、簡単に教えていただけますか。",
+    "model_answers": [
+      "Could you walk me through your career so far?"
+    ],
+    "expressions": [
+      {
+        "phrase": "walk through",
+        "explanation": "順を追って説明する"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-022",
+    "category": "sustainability",
+    "jp_text": "生物多様性は、次の大きな論点です。",
+    "model_answers": [
+      "Biodiversity is the next big issue."
+    ],
+    "expressions": [
+      {
+        "phrase": "biodiversity",
+        "explanation": "生物多様性"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-022",
+    "category": "sports_business",
+    "jp_text": "大会後の施設活用まで考えるべきです。",
+    "model_answers": [
+      "We should plan how venues will be used after the event."
+    ],
+    "expressions": [
+      {
+        "phrase": "venue",
+        "explanation": "会場"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-022",
+    "category": "urban_development",
+    "jp_text": "高齢者が出かけやすいまちにします。",
+    "model_answers": [
+      "We'll make it easier for older people to get out and about."
+    ],
+    "expressions": [
+      {
+        "phrase": "get out and about",
+        "explanation": "外出する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-023",
+    "category": "biz_communication",
+    "jp_text": "この続きはメールでやり取りしましょう。",
+    "model_answers": [
+      "Let's take the rest of this to email."
+    ],
+    "expressions": [
+      {
+        "phrase": "take ... to email",
+        "explanation": "メールに移す"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-023",
+    "category": "consulting_client",
+    "jp_text": "結論から申し上げると、撤退を検討すべきです。",
+    "model_answers": [
+      "In short, you should consider exiting the business."
+    ],
+    "expressions": [
+      {
+        "phrase": "exit",
+        "explanation": "撤退する"
+      }
+    ]
+  },
+  {
+    "id": "project-management-023",
+    "category": "project_management",
+    "jp_text": "この2つは、並行して進められます。",
+    "model_answers": [
+      "We can run these two in parallel."
+    ],
+    "expressions": [
+      {
+        "phrase": "in parallel",
+        "explanation": "並行して"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-023",
+    "category": "team_leadership",
+    "jp_text": "適材適所で配置し直しましょう。",
+    "model_answers": [
+      "Let's reassign people to roles that suit them."
+    ],
+    "expressions": [
+      {
+        "phrase": "reassign",
+        "explanation": "配置し直す"
+      },
+      {
+        "phrase": "suit",
+        "explanation": "適する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-023",
+    "category": "strategy_marketing",
+    "jp_text": "まず、実際の利用場面を観察しましょう。",
+    "model_answers": [
+      "Let's start by observing how people actually use it."
+    ],
+    "expressions": [
+      {
+        "phrase": "start by -ing",
+        "explanation": "まず〜する"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-023",
+    "category": "finance_accounting",
+    "jp_text": "類似企業と比べると割安です。",
+    "model_answers": [
+      "It looks cheap compared with its peers."
+    ],
+    "expressions": [
+      {
+        "phrase": "peers",
+        "explanation": "同業他社"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-023",
+    "category": "networking_career",
+    "jp_text": "これまで10年ほど働いてきました。",
+    "model_answers": [
+      "I've been working for about ten years."
+    ],
+    "expressions": [
+      {
+        "phrase": "for about",
+        "explanation": "約〜の間"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-023",
+    "category": "sustainability",
+    "jp_text": "気候変動は、事業リスクそのものです。",
+    "model_answers": [
+      "Climate change is a business risk in itself."
+    ],
+    "expressions": [
+      {
+        "phrase": "in itself",
+        "explanation": "それ自体"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-023",
+    "category": "sports_business",
+    "jp_text": "税金を投じる以上、説明責任があります。",
+    "model_answers": [
+      "If public money is involved, we owe people an explanation."
+    ],
+    "expressions": [
+      {
+        "phrase": "owe",
+        "explanation": "負っている"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-023",
+    "category": "urban_development",
+    "jp_text": "子育て世代に選ばれる地域を目指します。",
+    "model_answers": [
+      "We want to be the area young families choose."
+    ],
+    "expressions": [
+      {
+        "phrase": "young families",
+        "explanation": "子育て世帯"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-024",
+    "category": "biz_communication",
+    "jp_text": "それは別途、時間を取って話しましょう。",
+    "model_answers": [
+      "Let's set up some time to discuss that separately."
+    ],
+    "expressions": [
+      {
+        "phrase": "set up time",
+        "explanation": "時間を設定する"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-024",
+    "category": "consulting_client",
+    "jp_text": "この施策は、すぐに効果が出るものではありません。",
+    "model_answers": [
+      "This initiative won't deliver results overnight."
+    ],
+    "expressions": [
+      {
+        "phrase": "overnight",
+        "explanation": "一夜にして"
+      }
+    ]
+  },
+  {
+    "id": "project-management-024",
+    "category": "project_management",
+    "jp_text": "順番を入れ替えても、影響はありません。",
+    "model_answers": [
+      "Changing the order won't affect anything."
+    ],
+    "expressions": [
+      {
+        "phrase": "affect",
+        "explanation": "影響する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-024",
+    "category": "team_leadership",
+    "jp_text": "若手にもっと機会を与えるべきです。",
+    "model_answers": [
+      "We should give junior members more opportunities."
+    ],
+    "expressions": [
+      {
+        "phrase": "junior",
+        "explanation": "若手の"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-024",
+    "category": "strategy_marketing",
+    "jp_text": "調査の回答と、実際の行動は違います。",
+    "model_answers": [
+      "What people say in surveys differs from what they actually do."
+    ],
+    "expressions": [
+      {
+        "phrase": "differ from",
+        "explanation": "〜と異なる"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-024",
+    "category": "finance_accounting",
+    "jp_text": "のれんの減損が発生する恐れがあります。",
+    "model_answers": [
+      "There's a risk of a goodwill impairment."
+    ],
+    "expressions": [
+      {
+        "phrase": "goodwill",
+        "explanation": "のれん"
+      },
+      {
+        "phrase": "impairment",
+        "explanation": "減損"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-024",
+    "category": "networking_career",
+    "jp_text": "前職では何をされていたのですか。",
+    "model_answers": [
+      "What did you do before this?"
+    ],
+    "expressions": [
+      {
+        "phrase": "before this",
+        "explanation": "これ以前に"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-024",
+    "category": "sustainability",
+    "jp_text": "洪水などの物理的なリスクを評価します。",
+    "model_answers": [
+      "We'll assess physical risks such as flooding."
+    ],
+    "expressions": [
+      {
+        "phrase": "assess",
+        "explanation": "評価する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-024",
+    "category": "sports_business",
+    "jp_text": "負の遺産にしてはいけません。",
+    "model_answers": [
+      "It mustn't become a white elephant."
+    ],
+    "expressions": [
+      {
+        "phrase": "white elephant",
+        "explanation": "無用の長物"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-024",
+    "category": "urban_development",
+    "jp_text": "移住者を増やすだけでは、解決しません。",
+    "model_answers": [
+      "Attracting newcomers alone won't solve it."
+    ],
+    "expressions": [
+      {
+        "phrase": "alone",
+        "explanation": "〜だけでは"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-025",
+    "category": "biz_communication",
+    "jp_text": "本件、少し社内で持ち帰らせてください。",
+    "model_answers": [
+      "Let me take this back to my team."
+    ],
+    "expressions": [
+      {
+        "phrase": "take back",
+        "explanation": "持ち帰って検討する"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-025",
+    "category": "consulting_client",
+    "jp_text": "実行まで伴走させていただきます。",
+    "model_answers": [
+      "We'll support you all the way through implementation."
+    ],
+    "expressions": [
+      {
+        "phrase": "all the way through",
+        "explanation": "最後まで"
+      }
+    ]
+  },
+  {
+    "id": "project-management-025",
+    "category": "project_management",
+    "jp_text": "決定事項と宿題を整理しましょう。",
+    "model_answers": [
+      "Let's recap the decisions and action items."
+    ],
+    "expressions": [
+      {
+        "phrase": "recap",
+        "explanation": "要点を振り返る"
+      },
+      {
+        "phrase": "action item",
+        "explanation": "対応事項"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-025",
+    "category": "team_leadership",
+    "jp_text": "評価の理由を、きちんと説明します。",
+    "model_answers": [
+      "I'll explain the reasoning behind your evaluation."
+    ],
+    "expressions": [
+      {
+        "phrase": "reasoning behind",
+        "explanation": "〜の根拠"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-025",
+    "category": "strategy_marketing",
+    "jp_text": "この広告は、費用対効果が見合いません。",
+    "model_answers": [
+      "This ad isn't delivering enough return for the cost."
+    ],
+    "expressions": [
+      {
+        "phrase": "return",
+        "explanation": "見返り"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-025",
+    "category": "finance_accounting",
+    "jp_text": "費用に計上するか、資産にするかで利益が変わります。",
+    "model_answers": [
+      "Profit changes depending on whether you expense it or capitalise it."
+    ],
+    "expressions": [
+      {
+        "phrase": "expense",
+        "explanation": "費用計上する"
+      },
+      {
+        "phrase": "capitalise",
+        "explanation": "資産計上する"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-025",
+    "category": "networking_career",
+    "jp_text": "キャリアの軸は何ですか。",
+    "model_answers": [
+      "What's been the common thread in your career?"
+    ],
+    "expressions": [
+      {
+        "phrase": "common thread",
+        "explanation": "一貫した軸"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-025",
+    "category": "sustainability",
+    "jp_text": "移行のリスクと機会を整理しました。",
+    "model_answers": [
+      "We've mapped out the transition risks and opportunities."
+    ],
+    "expressions": [
+      {
+        "phrase": "map out",
+        "explanation": "整理する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-025",
+    "category": "sports_business",
+    "jp_text": "女子スポーツの市場は、急成長しています。",
+    "model_answers": [
+      "The market for women's sport is growing rapidly."
+    ],
+    "expressions": [
+      {
+        "phrase": "rapidly",
+        "explanation": "急速に"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-025",
+    "category": "urban_development",
+    "jp_text": "観光客が増えすぎて、住民の不満が高まっています。",
+    "model_answers": [
+      "Overtourism is fuelling resentment among residents."
+    ],
+    "expressions": [
+      {
+        "phrase": "fuel",
+        "explanation": "あおる"
+      },
+      {
+        "phrase": "resentment",
+        "explanation": "不満"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-026",
+    "category": "biz_communication",
+    "jp_text": "折り返しお電話してもよろしいですか。",
+    "model_answers": [
+      "May I call you back?"
+    ],
+    "expressions": [
+      {
+        "phrase": "call back",
+        "explanation": "折り返す"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-026",
+    "category": "consulting_client",
+    "jp_text": "担当部署ごとに、温度差があるように感じます。",
+    "model_answers": [
+      "The level of commitment seems to vary between departments."
+    ],
+    "expressions": [
+      {
+        "phrase": "vary",
+        "explanation": "ばらつく"
+      },
+      {
+        "phrase": "commitment",
+        "explanation": "本気度"
+      }
+    ]
+  },
+  {
+    "id": "project-management-026",
+    "category": "project_management",
+    "jp_text": "依頼の目的を、もう一度確認させてください。",
+    "model_answers": [
+      "Could you remind me what this request is for?"
+    ],
+    "expressions": [
+      {
+        "phrase": "remind",
+        "explanation": "思い出させる"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-026",
+    "category": "team_leadership",
+    "jp_text": "昇進、おめでとうございます。",
+    "model_answers": [
+      "Congratulations on your promotion."
+    ],
+    "expressions": [
+      {
+        "phrase": "promotion",
+        "explanation": "昇進"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-026",
+    "category": "strategy_marketing",
+    "jp_text": "販路を広げることが先決です。",
+    "model_answers": [
+      "Expanding our distribution channels comes first."
+    ],
+    "expressions": [
+      {
+        "phrase": "come first",
+        "explanation": "先決である"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-026",
+    "category": "finance_accounting",
+    "jp_text": "埋没費用にとらわれてはいけません。",
+    "model_answers": [
+      "We shouldn't get hung up on sunk costs."
+    ],
+    "expressions": [
+      {
+        "phrase": "get hung up on",
+        "explanation": "こだわる"
+      },
+      {
+        "phrase": "sunk cost",
+        "explanation": "埋没費用"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-026",
+    "category": "networking_career",
+    "jp_text": "転職を考えたことはありますか。",
+    "model_answers": [
+      "Have you ever thought about changing jobs?"
+    ],
+    "expressions": [
+      {
+        "phrase": "change jobs",
+        "explanation": "転職する"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-026",
+    "category": "sustainability",
+    "jp_text": "経営戦略と切り離して考えることはできません。",
+    "model_answers": [
+      "It can't be treated separately from business strategy."
+    ],
+    "expressions": [
+      {
+        "phrase": "separately from",
+        "explanation": "切り離して"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-026",
+    "category": "sports_business",
+    "jp_text": "スポーツは、人の健康にも貢献します。",
+    "model_answers": [
+      "Sport also contributes to people's health."
+    ],
+    "expressions": [
+      {
+        "phrase": "contribute to",
+        "explanation": "貢献する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-026",
+    "category": "urban_development",
+    "jp_text": "観光と生活の両立が必要です。",
+    "model_answers": [
+      "Tourism needs to coexist with everyday life."
+    ],
+    "expressions": [
+      {
+        "phrase": "coexist",
+        "explanation": "共存する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-027",
+    "category": "biz_communication",
+    "jp_text": "お電話が少し遠いようです。",
+    "model_answers": [
+      "I'm having trouble hearing you."
+    ],
+    "expressions": [
+      {
+        "phrase": "have trouble -ing",
+        "explanation": "〜しにくい"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-027",
+    "category": "consulting_client",
+    "jp_text": "論点を広げすぎないようにしましょう。",
+    "model_answers": [
+      "Let's make sure we don't spread ourselves too thin."
+    ],
+    "expressions": [
+      {
+        "phrase": "spread oneself thin",
+        "explanation": "手を広げすぎる"
+      }
+    ]
+  },
+  {
+    "id": "project-management-027",
+    "category": "project_management",
+    "jp_text": "そこまでの精度は、今は必要ありません。",
+    "model_answers": [
+      "We don't need that level of detail at this point."
+    ],
+    "expressions": [
+      {
+        "phrase": "level of detail",
+        "explanation": "詳細さの度合い"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-027",
+    "category": "team_leadership",
+    "jp_text": "彼女は来月、別の部署に異動します。",
+    "model_answers": [
+      "She's moving to a different department next month."
+    ],
+    "expressions": [
+      {
+        "phrase": "move to",
+        "explanation": "異動する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-027",
+    "category": "strategy_marketing",
+    "jp_text": "値上げしても、顧客は残ると考えます。",
+    "model_answers": [
+      "I believe customers will stay even if we raise prices."
+    ],
+    "expressions": [
+      {
+        "phrase": "even if",
+        "explanation": "たとえ〜でも"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-027",
+    "category": "finance_accounting",
+    "jp_text": "機会費用も考慮に入れるべきです。",
+    "model_answers": [
+      "We should also take opportunity cost into account."
+    ],
+    "expressions": [
+      {
+        "phrase": "take into account",
+        "explanation": "考慮する"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-027",
+    "category": "networking_career",
+    "jp_text": "この経験を、仕事に持ち帰りたいです。",
+    "model_answers": [
+      "I want to bring this experience back to my work."
+    ],
+    "expressions": [
+      {
+        "phrase": "bring back",
+        "explanation": "持ち帰る"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-027",
+    "category": "sustainability",
+    "jp_text": "担当部署だけの仕事にしてはいけません。",
+    "model_answers": [
+      "It mustn't be left to one department alone."
+    ],
+    "expressions": [
+      {
+        "phrase": "be left to",
+        "explanation": "〜任せになる"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-027",
+    "category": "sports_business",
+    "jp_text": "部活動の地域移行が進んでいます。",
+    "model_answers": [
+      "School sports clubs are gradually being handed over to local communities."
+    ],
+    "expressions": [
+      {
+        "phrase": "hand over to",
+        "explanation": "移管する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-027",
+    "category": "urban_development",
+    "jp_text": "宿泊税の使い道を、明確にすべきです。",
+    "model_answers": [
+      "It should be clear how the accommodation tax is spent."
+    ],
+    "expressions": [
+      {
+        "phrase": "accommodation tax",
+        "explanation": "宿泊税"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-028",
+    "category": "biz_communication",
+    "jp_text": "議事録は、私のほうで作成して回します。",
+    "model_answers": [
+      "I'll write up the minutes and send them around."
+    ],
+    "expressions": [
+      {
+        "phrase": "write up the minutes",
+        "explanation": "議事録を作る"
+      },
+      {
+        "phrase": "send around",
+        "explanation": "回覧する"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-028",
+    "category": "consulting_client",
+    "jp_text": "ご指摘を踏まえて、資料を修正しました。",
+    "model_answers": [
+      "We've revised the deck based on your comments."
+    ],
+    "expressions": [
+      {
+        "phrase": "deck",
+        "explanation": "スライド資料"
+      }
+    ]
+  },
+  {
+    "id": "project-management-028",
+    "category": "project_management",
+    "jp_text": "まずは80点の出来で出して、直しましょう。",
+    "model_answers": [
+      "Let's get an 80 percent version out first and then refine it."
+    ],
+    "expressions": [
+      {
+        "phrase": "refine",
+        "explanation": "磨き上げる"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-028",
+    "category": "team_leadership",
+    "jp_text": "後任はまだ決まっていません。",
+    "model_answers": [
+      "A successor hasn't been chosen yet."
+    ],
+    "expressions": [
+      {
+        "phrase": "successor",
+        "explanation": "後任"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-028",
+    "category": "strategy_marketing",
+    "jp_text": "共食いが起きる可能性があります。",
+    "model_answers": [
+      "There's a risk of cannibalisation."
+    ],
+    "expressions": [
+      {
+        "phrase": "cannibalisation",
+        "explanation": "自社製品同士の食い合い"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-028",
+    "category": "finance_accounting",
+    "jp_text": "感度分析をしてみましょう。",
+    "model_answers": [
+      "Let's run a sensitivity analysis."
+    ],
+    "expressions": [
+      {
+        "phrase": "run an analysis",
+        "explanation": "分析を行う"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-028",
+    "category": "networking_career",
+    "jp_text": "長期的には、国際的な案件を率いたいです。",
+    "model_answers": [
+      "In the long term, I'd like to lead international projects."
+    ],
+    "expressions": [
+      {
+        "phrase": "In the long term",
+        "explanation": "長期的には"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-028",
+    "category": "sustainability",
+    "jp_text": "取締役会の関与が欠かせません。",
+    "model_answers": [
+      "Board involvement is essential."
+    ],
+    "expressions": [
+      {
+        "phrase": "essential",
+        "explanation": "不可欠な"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-028",
+    "category": "sports_business",
+    "jp_text": "指導者の担い手が足りません。",
+    "model_answers": [
+      "There's a shortage of coaches."
+    ],
+    "expressions": [
+      {
+        "phrase": "shortage",
+        "explanation": "不足"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-028",
+    "category": "urban_development",
+    "jp_text": "災害に強いまちづくりを進めます。",
+    "model_answers": [
+      "We'll build cities that are resilient to disasters."
+    ],
+    "expressions": [
+      {
+        "phrase": "resilient",
+        "explanation": "強靭な"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-029",
+    "category": "biz_communication",
+    "jp_text": "録画してもかまいませんか。",
+    "model_answers": [
+      "Do you mind if I record this?"
+    ],
+    "expressions": [
+      {
+        "phrase": "Do you mind if",
+        "explanation": "〜してもかまいませんか"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-029",
+    "category": "consulting_client",
+    "jp_text": "御社の強みを活かせる領域に絞るべきです。",
+    "model_answers": [
+      "You should focus on areas where you can leverage your strengths."
+    ],
+    "expressions": [
+      {
+        "phrase": "leverage",
+        "explanation": "活かす"
+      }
+    ]
+  },
+  {
+    "id": "project-management-029",
+    "category": "project_management",
+    "jp_text": "急な依頼で申し訳ないのですが、今日中に対応できますか。",
+    "model_answers": [
+      "Sorry for the short notice, but could you handle this today?"
+    ],
+    "expressions": [
+      {
+        "phrase": "short notice",
+        "explanation": "急な依頼"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-029",
+    "category": "team_leadership",
+    "jp_text": "採用では、何より姿勢を重視しています。",
+    "model_answers": [
+      "In hiring, we value attitude above all."
+    ],
+    "expressions": [
+      {
+        "phrase": "above all",
+        "explanation": "何よりも"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-029",
+    "category": "strategy_marketing",
+    "jp_text": "海外展開は、段階的に進めます。",
+    "model_answers": [
+      "We'll expand overseas in stages."
+    ],
+    "expressions": [
+      {
+        "phrase": "in stages",
+        "explanation": "段階的に"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-029",
+    "category": "finance_accounting",
+    "jp_text": "楽観と悲観の2つのシナリオを用意しました。",
+    "model_answers": [
+      "We've prepared an upside case and a downside case."
+    ],
+    "expressions": [
+      {
+        "phrase": "upside case",
+        "explanation": "楽観シナリオ"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-029",
+    "category": "networking_career",
+    "jp_text": "私の一番の強みは、複雑な話を整理する力です。",
+    "model_answers": [
+      "My biggest strength is making complex issues clear."
+    ],
+    "expressions": [
+      {
+        "phrase": "make ... clear",
+        "explanation": "整理する"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-029",
+    "category": "sustainability",
+    "jp_text": "役員報酬を、環境目標と連動させる企業もあります。",
+    "model_answers": [
+      "Some companies link executive pay to environmental targets."
+    ],
+    "expressions": [
+      {
+        "phrase": "link A to B",
+        "explanation": "AをBに連動させる"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-029",
+    "category": "sports_business",
+    "jp_text": "賭けの市場との関係には、注意が必要です。",
+    "model_answers": [
+      "We need to be cautious about ties to the betting market."
+    ],
+    "expressions": [
+      {
+        "phrase": "ties to",
+        "explanation": "〜との関係"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-029",
+    "category": "urban_development",
+    "jp_text": "老朽化したインフラの更新が急務です。",
+    "model_answers": [
+      "Replacing ageing infrastructure is urgent."
+    ],
+    "expressions": [
+      {
+        "phrase": "ageing",
+        "explanation": "老朽化した"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-030",
+    "category": "biz_communication",
+    "jp_text": "時差の関係で、ロンドン時間の朝が助かります。",
+    "model_answers": [
+      "Given the time difference, a London morning would suit me best."
+    ],
+    "expressions": [
+      {
+        "phrase": "given",
+        "explanation": "〜を考えると"
+      },
+      {
+        "phrase": "suit",
+        "explanation": "都合が合う"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-030",
+    "category": "consulting_client",
+    "jp_text": "前提が変われば、結論も変わります。",
+    "model_answers": [
+      "If the assumptions change, so does the conclusion."
+    ],
+    "expressions": [
+      {
+        "phrase": "so does",
+        "explanation": "〜もそうなる"
+      }
+    ]
+  },
+  {
+    "id": "project-management-030",
+    "category": "project_management",
+    "jp_text": "今週は手一杯です。",
+    "model_answers": [
+      "I'm fully stretched this week.",
+      "I have a lot on my plate this week."
+    ],
+    "expressions": [
+      {
+        "phrase": "fully stretched",
+        "explanation": "余力がない"
+      },
+      {
+        "phrase": "on one's plate",
+        "explanation": "抱えている"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-030",
+    "category": "team_leadership",
+    "jp_text": "離職が続いているのが気がかりです。",
+    "model_answers": [
+      "I'm concerned that people keep leaving."
+    ],
+    "expressions": [
+      {
+        "phrase": "keep -ing",
+        "explanation": "〜し続ける"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-030",
+    "category": "strategy_marketing",
+    "jp_text": "現地の商習慣を理解する必要があります。",
+    "model_answers": [
+      "We need to understand local business practices."
+    ],
+    "expressions": [
+      {
+        "phrase": "business practice",
+        "explanation": "商慣行"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-030",
+    "category": "finance_accounting",
+    "jp_text": "この数字の根拠を教えてください。",
+    "model_answers": [
+      "What's this figure based on?"
+    ],
+    "expressions": [
+      {
+        "phrase": "be based on",
+        "explanation": "〜に基づく"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-030",
+    "category": "networking_career",
+    "jp_text": "留学の一番の収穫は、人とのつながりです。",
+    "model_answers": [
+      "The best thing I've gained here is the people I've met."
+    ],
+    "expressions": [
+      {
+        "phrase": "gain",
+        "explanation": "得る"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-030",
+    "category": "sustainability",
+    "jp_text": "数値化しにくい価値を、どう示すかが課題です。",
+    "model_answers": [
+      "The challenge is how to show value that's hard to quantify."
+    ],
+    "expressions": [
+      {
+        "phrase": "quantify",
+        "explanation": "数値化する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-030",
+    "category": "sports_business",
+    "jp_text": "競技の公正さが損なわれれば、価値は失われます。",
+    "model_answers": [
+      "If the integrity of the game is compromised, its value disappears."
+    ],
+    "expressions": [
+      {
+        "phrase": "integrity",
+        "explanation": "高潔性"
+      },
+      {
+        "phrase": "compromise",
+        "explanation": "損なう"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-030",
+    "category": "urban_development",
+    "jp_text": "全部を維持することは、現実的ではありません。",
+    "model_answers": [
+      "It isn't realistic to keep everything going."
+    ],
+    "expressions": [
+      {
+        "phrase": "keep going",
+        "explanation": "維持する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-031",
+    "category": "biz_communication",
+    "jp_text": "カレンダーの招待をお送りしておきます。",
+    "model_answers": [
+      "I'll send you a calendar invite."
+    ],
+    "expressions": [
+      {
+        "phrase": "invite",
+        "explanation": "招待"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-031",
+    "category": "consulting_client",
+    "jp_text": "追加費用が発生する場合は、事前にご相談します。",
+    "model_answers": [
+      "We'll consult you in advance if any extra costs arise."
+    ],
+    "expressions": [
+      {
+        "phrase": "in advance",
+        "explanation": "事前に"
+      },
+      {
+        "phrase": "arise",
+        "explanation": "発生する"
+      }
+    ]
+  },
+  {
+    "id": "project-management-031",
+    "category": "project_management",
+    "jp_text": "来週なら対応できます。",
+    "model_answers": [
+      "I can get to it next week."
+    ],
+    "expressions": [
+      {
+        "phrase": "get to",
+        "explanation": "着手する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-031",
+    "category": "team_leadership",
+    "jp_text": "数字の責任は、私が持ちます。",
+    "model_answers": [
+      "I'll be accountable for the numbers."
+    ],
+    "expressions": [
+      {
+        "phrase": "accountable",
+        "explanation": "説明責任を負う"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-031",
+    "category": "strategy_marketing",
+    "jp_text": "その戦略は、誰が実行するのですか。",
+    "model_answers": [
+      "Who's going to execute that strategy?"
+    ],
+    "expressions": [
+      {
+        "phrase": "execute",
+        "explanation": "実行する"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-031",
+    "category": "finance_accounting",
+    "jp_text": "費用の内訳を見せていただけますか。",
+    "model_answers": [
+      "Could you show me a breakdown of the costs?"
+    ],
+    "expressions": [
+      {
+        "phrase": "breakdown",
+        "explanation": "内訳"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-031",
+    "category": "networking_career",
+    "jp_text": "英語での議論には、まだ苦労しています。",
+    "model_answers": [
+      "I still find it hard to keep up in English discussions."
+    ],
+    "expressions": [
+      {
+        "phrase": "keep up",
+        "explanation": "ついていく"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-031",
+    "category": "sustainability",
+    "jp_text": "社会的な意義と収益性を両立させます。",
+    "model_answers": [
+      "We'll balance social impact with profitability."
+    ],
+    "expressions": [
+      {
+        "phrase": "balance A with B",
+        "explanation": "AとBを両立させる"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-031",
+    "category": "sports_business",
+    "jp_text": "選手の健康を守ることが最優先です。",
+    "model_answers": [
+      "Protecting player welfare is the top priority."
+    ],
+    "expressions": [
+      {
+        "phrase": "welfare",
+        "explanation": "健康と福祉"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-031",
+    "category": "urban_development",
+    "jp_text": "何を残し、何をたたむかを決める必要があります。",
+    "model_answers": [
+      "We have to decide what to keep and what to let go."
+    ],
+    "expressions": [
+      {
+        "phrase": "let go",
+        "explanation": "手放す"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-032",
+    "category": "biz_communication",
+    "jp_text": "ご都合のよい候補をいくつかいただけますか。",
+    "model_answers": [
+      "Could you give me a few times that work for you?"
+    ],
+    "expressions": [
+      {
+        "phrase": "times that work",
+        "explanation": "都合のつく時間"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-032",
+    "category": "consulting_client",
+    "jp_text": "それは御社の中でしか決められないことです。",
+    "model_answers": [
+      "That's something only your organisation can decide."
+    ],
+    "expressions": [
+      {
+        "phrase": "organisation",
+        "explanation": "組織"
+      }
+    ]
+  },
+  {
+    "id": "project-management-032",
+    "category": "project_management",
+    "jp_text": "その作業は、ほぼ終わっています。",
+    "model_answers": [
+      "That task is almost done.",
+      "I'm nearly there with that."
+    ],
+    "expressions": [
+      {
+        "phrase": "be nearly there",
+        "explanation": "あと少し"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-032",
+    "category": "team_leadership",
+    "jp_text": "責めるつもりはありません。原因を知りたいだけです。",
+    "model_answers": [
+      "I'm not trying to blame anyone. I just want to know what caused it."
+    ],
+    "expressions": [
+      {
+        "phrase": "blame",
+        "explanation": "責める"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-032",
+    "category": "strategy_marketing",
+    "jp_text": "戦略とは、何をやらないかを決めることです。",
+    "model_answers": [
+      "Strategy is about choosing what not to do."
+    ],
+    "expressions": [
+      {
+        "phrase": "be about",
+        "explanation": "本質は〜だ"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-032",
+    "category": "finance_accounting",
+    "jp_text": "初期投資は大きいですが、維持費は抑えられます。",
+    "model_answers": [
+      "The upfront investment is large, but running costs are low."
+    ],
+    "expressions": [
+      {
+        "phrase": "upfront",
+        "explanation": "初期の"
+      },
+      {
+        "phrase": "running cost",
+        "explanation": "維持費"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-032",
+    "category": "networking_career",
+    "jp_text": "異なる業界の話は、刺激になります。",
+    "model_answers": [
+      "I find it stimulating to hear about other industries."
+    ],
+    "expressions": [
+      {
+        "phrase": "stimulating",
+        "explanation": "刺激的な"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-032",
+    "category": "sustainability",
+    "jp_text": "寄付ではなく、事業として成り立たせたいです。",
+    "model_answers": [
+      "I want it to work as a business, not as charity."
+    ],
+    "expressions": [
+      {
+        "phrase": "work as",
+        "explanation": "〜として成り立つ"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-032",
+    "category": "sports_business",
+    "jp_text": "日程が過密になっています。",
+    "model_answers": [
+      "The fixture schedule has become overcrowded."
+    ],
+    "expressions": [
+      {
+        "phrase": "fixture",
+        "explanation": "試合日程"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-032",
+    "category": "urban_development",
+    "jp_text": "データを使って、人の動きを分析します。",
+    "model_answers": [
+      "We'll use data to analyse how people move around."
+    ],
+    "expressions": [
+      {
+        "phrase": "move around",
+        "explanation": "動き回る"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-033",
+    "category": "biz_communication",
+    "jp_text": "お忙しいところ恐縮ですが、ご確認をお願いします。",
+    "model_answers": [
+      "I know you're busy, but could you please check this?",
+      "Sorry to bother you, but I'd appreciate your review."
+    ],
+    "expressions": [
+      {
+        "phrase": "appreciate",
+        "explanation": "感謝する、ありがたく思う"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-033",
+    "category": "consulting_client",
+    "jp_text": "第三者の立場から申し上げます。",
+    "model_answers": [
+      "Let me offer an outside perspective."
+    ],
+    "expressions": [
+      {
+        "phrase": "outside perspective",
+        "explanation": "外部の視点"
+      }
+    ]
+  },
+  {
+    "id": "project-management-033",
+    "category": "project_management",
+    "jp_text": "残りは、確認だけです。",
+    "model_answers": [
+      "All that's left is a final check."
+    ],
+    "expressions": [
+      {
+        "phrase": "All that's left is",
+        "explanation": "残るは〜だけ"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-033",
+    "category": "team_leadership",
+    "jp_text": "率直に言ってくれて、ありがとうございます。",
+    "model_answers": [
+      "Thanks for being so candid with me."
+    ],
+    "expressions": [
+      {
+        "phrase": "candid",
+        "explanation": "率直な"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-033",
+    "category": "strategy_marketing",
+    "jp_text": "規模の経済が働きやすい業界です。",
+    "model_answers": [
+      "It's an industry where economies of scale matter."
+    ],
+    "expressions": [
+      {
+        "phrase": "economies of scale",
+        "explanation": "規模の経済"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-033",
+    "category": "finance_accounting",
+    "jp_text": "社内の投資基準を満たしていません。",
+    "model_answers": [
+      "It doesn't meet our internal investment hurdle."
+    ],
+    "expressions": [
+      {
+        "phrase": "hurdle",
+        "explanation": "(投資の)基準"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-033",
+    "category": "networking_career",
+    "jp_text": "その点は、日本とかなり事情が違います。",
+    "model_answers": [
+      "Things are quite different from that in Japan."
+    ],
+    "expressions": [
+      {
+        "phrase": "quite",
+        "explanation": "かなり"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-033",
+    "category": "sustainability",
+    "jp_text": "削減の効果は、10年単位で見る必要があります。",
+    "model_answers": [
+      "The impact of the cuts needs to be judged over decades."
+    ],
+    "expressions": [
+      {
+        "phrase": "over decades",
+        "explanation": "数十年で"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-033",
+    "category": "sports_business",
+    "jp_text": "クラブの価値は、どう評価すればよいでしょうか。",
+    "model_answers": [
+      "How should we value a sports club?"
+    ],
+    "expressions": [
+      {
+        "phrase": "value",
+        "explanation": "評価する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-033",
+    "category": "urban_development",
+    "jp_text": "実証実験で終わってしまう例が多いです。",
+    "model_answers": [
+      "Many projects never get beyond the pilot stage."
+    ],
+    "expressions": [
+      {
+        "phrase": "get beyond",
+        "explanation": "〜より先に進む"
+      },
+      {
+        "phrase": "pilot",
+        "explanation": "実証"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-034",
+    "category": "biz_communication",
+    "jp_text": "先ほどのファイルは古い版でした。こちらが最新版です。",
+    "model_answers": [
+      "The file I sent earlier was an old version. Here's the latest one."
+    ],
+    "expressions": [
+      {
+        "phrase": "latest",
+        "explanation": "最新の"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-034",
+    "category": "consulting_client",
+    "jp_text": "経営課題と現場の実感に、ずれがあります。",
+    "model_answers": [
+      "There's a disconnect between management's priorities and what people on the ground feel."
+    ],
+    "expressions": [
+      {
+        "phrase": "disconnect",
+        "explanation": "ずれ"
+      },
+      {
+        "phrase": "on the ground",
+        "explanation": "現場の"
+      }
+    ]
+  },
+  {
+    "id": "project-management-034",
+    "category": "project_management",
+    "jp_text": "変更が入ったので、スケジュールを引き直します。",
+    "model_answers": [
+      "There's been a change, so I'll redraw the schedule."
+    ],
+    "expressions": [
+      {
+        "phrase": "redraw",
+        "explanation": "引き直す"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-034",
+    "category": "team_leadership",
+    "jp_text": "その件は、私の判断ミスでした。",
+    "model_answers": [
+      "That was an error of judgement on my part."
+    ],
+    "expressions": [
+      {
+        "phrase": "on my part",
+        "explanation": "私の側の"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-034",
+    "category": "strategy_marketing",
+    "jp_text": "ネットワーク効果が、勝敗を分けます。",
+    "model_answers": [
+      "Network effects will decide the winner."
+    ],
+    "expressions": [
+      {
+        "phrase": "network effects",
+        "explanation": "ネットワーク効果"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-034",
+    "category": "finance_accounting",
+    "jp_text": "金利の上昇が、重荷になります。",
+    "model_answers": [
+      "Rising interest rates will be a drag."
+    ],
+    "expressions": [
+      {
+        "phrase": "drag",
+        "explanation": "足かせ"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-034",
+    "category": "networking_career",
+    "jp_text": "日本の企業文化について、よく聞かれます。",
+    "model_answers": [
+      "People often ask me about Japanese corporate culture."
+    ],
+    "expressions": [
+      {
+        "phrase": "corporate culture",
+        "explanation": "企業文化"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-034",
+    "category": "sustainability",
+    "jp_text": "再エネは、天候に左右されます。",
+    "model_answers": [
+      "Renewables depend on the weather."
+    ],
+    "expressions": [
+      {
+        "phrase": "depend on",
+        "explanation": "左右される"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-034",
+    "category": "sports_business",
+    "jp_text": "黒字のクラブは、意外に少ないです。",
+    "model_answers": [
+      "Surprisingly few clubs are profitable."
+    ],
+    "expressions": [
+      {
+        "phrase": "Surprisingly few",
+        "explanation": "意外に少ない"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-034",
+    "category": "urban_development",
+    "jp_text": "住民にとっての利点が、見えにくいです。",
+    "model_answers": [
+      "The benefits to residents aren't obvious."
+    ],
+    "expressions": [
+      {
+        "phrase": "obvious",
+        "explanation": "明らかな"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-035",
+    "category": "biz_communication",
+    "jp_text": "全員に返信する必要はありません。",
+    "model_answers": [
+      "There's no need to reply all."
+    ],
+    "expressions": [
+      {
+        "phrase": "reply all",
+        "explanation": "全員に返信"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-035",
+    "category": "consulting_client",
+    "jp_text": "ご要望を整理すると、2点に集約されます。",
+    "model_answers": [
+      "If I boil down your requests, there are two key points."
+    ],
+    "expressions": [
+      {
+        "phrase": "boil down",
+        "explanation": "要約する"
+      }
+    ]
+  },
+  {
+    "id": "project-management-035",
+    "category": "project_management",
+    "jp_text": "このままでは、納期に間に合いません。",
+    "model_answers": [
+      "At this rate, we won't make the delivery date."
+    ],
+    "expressions": [
+      {
+        "phrase": "at this rate",
+        "explanation": "このままでは"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-035",
+    "category": "team_leadership",
+    "jp_text": "一人で抱え込まないでください。",
+    "model_answers": [
+      "Don't try to carry it all yourself."
+    ],
+    "expressions": [
+      {
+        "phrase": "carry",
+        "explanation": "抱える"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-035",
+    "category": "strategy_marketing",
+    "jp_text": "乗り換えコストを高める工夫が必要です。",
+    "model_answers": [
+      "We need ways to raise switching costs."
+    ],
+    "expressions": [
+      {
+        "phrase": "switching cost",
+        "explanation": "乗り換え費用"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-035",
+    "category": "finance_accounting",
+    "jp_text": "手元資金は、半年分あります。",
+    "model_answers": [
+      "We have enough cash for six months."
+    ],
+    "expressions": [
+      {
+        "phrase": "enough for",
+        "explanation": "〜分の"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-035",
+    "category": "networking_career",
+    "jp_text": "合意形成に時間がかかる分、実行は速いです。",
+    "model_answers": [
+      "Building consensus takes time, but execution is then quick."
+    ],
+    "expressions": [
+      {
+        "phrase": "execution",
+        "explanation": "実行"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-035",
+    "category": "sustainability",
+    "jp_text": "蓄電の技術が、鍵を握ります。",
+    "model_answers": [
+      "Storage technology holds the key."
+    ],
+    "expressions": [
+      {
+        "phrase": "hold the key",
+        "explanation": "鍵を握る"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-035",
+    "category": "sports_business",
+    "jp_text": "オーナーが赤字を埋めている状態です。",
+    "model_answers": [
+      "The owner is covering the losses."
+    ],
+    "expressions": [
+      {
+        "phrase": "cover losses",
+        "explanation": "赤字を補填する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-035",
+    "category": "urban_development",
+    "jp_text": "縦割りが、まちづくりの妨げになっています。",
+    "model_answers": [
+      "Siloed government gets in the way of good planning."
+    ],
+    "expressions": [
+      {
+        "phrase": "siloed",
+        "explanation": "縦割りの"
+      },
+      {
+        "phrase": "get in the way",
+        "explanation": "妨げる"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-036",
+    "category": "biz_communication",
+    "jp_text": "この件の窓口は、今後私が務めます。",
+    "model_answers": [
+      "I'll be your point of contact on this from now on."
+    ],
+    "expressions": [
+      {
+        "phrase": "point of contact",
+        "explanation": "窓口"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-036",
+    "category": "consulting_client",
+    "jp_text": "短期と中長期を分けて考えましょう。",
+    "model_answers": [
+      "Let's separate the short term from the medium to long term."
+    ],
+    "expressions": [
+      {
+        "phrase": "separate A from B",
+        "explanation": "AとBを分ける"
+      }
+    ]
+  },
+  {
+    "id": "project-management-036",
+    "category": "project_management",
+    "jp_text": "締め切りを延ばす交渉はできますか。",
+    "model_answers": [
+      "Is there any room to negotiate an extension?"
+    ],
+    "expressions": [
+      {
+        "phrase": "extension",
+        "explanation": "延長"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-036",
+    "category": "team_leadership",
+    "jp_text": "みんなの知恵を借りたいです。",
+    "model_answers": [
+      "I'd like to tap into everyone's ideas."
+    ],
+    "expressions": [
+      {
+        "phrase": "tap into",
+        "explanation": "活用する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-036",
+    "category": "strategy_marketing",
+    "jp_text": "この需要は、一過性かもしれません。",
+    "model_answers": [
+      "This demand may be short-lived."
+    ],
+    "expressions": [
+      {
+        "phrase": "short-lived",
+        "explanation": "一時的な"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-036",
+    "category": "finance_accounting",
+    "jp_text": "収益の柱が一つに偏っています。",
+    "model_answers": [
+      "We rely too heavily on a single revenue stream."
+    ],
+    "expressions": [
+      {
+        "phrase": "revenue stream",
+        "explanation": "収益源"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-036",
+    "category": "networking_career",
+    "jp_text": "週末はどう過ごしていますか。",
+    "model_answers": [
+      "What do you usually get up to at weekends?"
+    ],
+    "expressions": [
+      {
+        "phrase": "get up to",
+        "explanation": "(何を)する"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-036",
+    "category": "sustainability",
+    "jp_text": "原子力をどう位置づけるかは、意見が分かれます。",
+    "model_answers": [
+      "People are divided over what role nuclear power should play."
+    ],
+    "expressions": [
+      {
+        "phrase": "be divided over",
+        "explanation": "意見が分かれる"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-036",
+    "category": "sports_business",
+    "jp_text": "アリーナを中心にまちを活性化させます。",
+    "model_answers": [
+      "We'll use the arena to revitalise the surrounding area."
+    ],
+    "expressions": [
+      {
+        "phrase": "revitalise",
+        "explanation": "活性化する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-036",
+    "category": "urban_development",
+    "jp_text": "地元企業を巻き込むことが成功の条件です。",
+    "model_answers": [
+      "Success depends on involving local businesses."
+    ],
+    "expressions": [
+      {
+        "phrase": "involve",
+        "explanation": "巻き込む"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-037",
+    "category": "biz_communication",
+    "jp_text": "引き継ぎを受けましたので、よろしくお願いいたします。",
+    "model_answers": [
+      "I've taken over from my colleague, and I look forward to working with you."
+    ],
+    "expressions": [
+      {
+        "phrase": "take over from",
+        "explanation": "〜から引き継ぐ"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-037",
+    "category": "consulting_client",
+    "jp_text": "この提案には、リスクも率直に記載しています。",
+    "model_answers": [
+      "The proposal is upfront about the risks as well."
+    ],
+    "expressions": [
+      {
+        "phrase": "be upfront about",
+        "explanation": "〜を率直に示す"
+      }
+    ]
+  },
+  {
+    "id": "project-management-037",
+    "category": "project_management",
+    "jp_text": "同じ失敗を繰り返さない仕組みを作りましょう。",
+    "model_answers": [
+      "Let's put a process in place so this doesn't happen again."
+    ],
+    "expressions": [
+      {
+        "phrase": "put ... in place",
+        "explanation": "仕組みを整える"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-037",
+    "category": "team_leadership",
+    "jp_text": "よい仕事は、すぐに称えるようにしています。",
+    "model_answers": [
+      "I make a point of recognising good work right away."
+    ],
+    "expressions": [
+      {
+        "phrase": "make a point of",
+        "explanation": "必ず〜する"
+      },
+      {
+        "phrase": "recognise",
+        "explanation": "称える"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-037",
+    "category": "strategy_marketing",
+    "jp_text": "長い目で見れば、投資する価値があります。",
+    "model_answers": [
+      "In the long run, it's worth investing in."
+    ],
+    "expressions": [
+      {
+        "phrase": "in the long run",
+        "explanation": "長期的には"
+      },
+      {
+        "phrase": "worth -ing",
+        "explanation": "〜する価値がある"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-037",
+    "category": "finance_accounting",
+    "jp_text": "単位あたりの採算は取れていますか。",
+    "model_answers": [
+      "Are the unit economics sound?"
+    ],
+    "expressions": [
+      {
+        "phrase": "unit economics",
+        "explanation": "単位採算"
+      },
+      {
+        "phrase": "sound",
+        "explanation": "健全な"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-037",
+    "category": "networking_career",
+    "jp_text": "ロンドンの生活には慣れましたか。",
+    "model_answers": [
+      "Have you settled into life in London?"
+    ],
+    "expressions": [
+      {
+        "phrase": "settle into",
+        "explanation": "慣れる"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-037",
+    "category": "sustainability",
+    "jp_text": "公正な移行という視点も忘れてはいけません。",
+    "model_answers": [
+      "We mustn't lose sight of a just transition."
+    ],
+    "expressions": [
+      {
+        "phrase": "lose sight of",
+        "explanation": "見失う"
+      },
+      {
+        "phrase": "just transition",
+        "explanation": "公正な移行"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-037",
+    "category": "sports_business",
+    "jp_text": "海外ツアーは、新規ファン獲得の手段です。",
+    "model_answers": [
+      "Overseas tours are a way to win new fans."
+    ],
+    "expressions": [
+      {
+        "phrase": "win fans",
+        "explanation": "ファンを獲得する"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-037",
+    "category": "urban_development",
+    "jp_text": "外部の視点と地元の知恵を組み合わせます。",
+    "model_answers": [
+      "We'll combine outside perspectives with local knowledge."
+    ],
+    "expressions": [
+      {
+        "phrase": "combine A with B",
+        "explanation": "AとBを組み合わせる"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-038",
+    "category": "biz_communication",
+    "jp_text": "緊急でしたら、携帯にご連絡ください。",
+    "model_answers": [
+      "If it's urgent, please call my mobile."
+    ],
+    "expressions": [
+      {
+        "phrase": "urgent",
+        "explanation": "緊急の"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-038",
+    "category": "consulting_client",
+    "jp_text": "中間報告の時点で、方向性を固めたいです。",
+    "model_answers": [
+      "We'd like to lock in the direction by the interim report."
+    ],
+    "expressions": [
+      {
+        "phrase": "lock in",
+        "explanation": "固める"
+      },
+      {
+        "phrase": "interim",
+        "explanation": "中間の"
+      }
+    ]
+  },
+  {
+    "id": "project-management-038",
+    "category": "project_management",
+    "jp_text": "振り返りの時間を取りませんか。",
+    "model_answers": [
+      "Shall we make time for a retrospective?"
+    ],
+    "expressions": [
+      {
+        "phrase": "retrospective",
+        "explanation": "振り返り"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-038",
+    "category": "team_leadership",
+    "jp_text": "期限の感覚を合わせておきましょう。",
+    "model_answers": [
+      "Let's make sure we have the same sense of timing."
+    ],
+    "expressions": [
+      {
+        "phrase": "sense of timing",
+        "explanation": "時間感覚"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-038",
+    "category": "strategy_marketing",
+    "jp_text": "破壊的な技術が、前提を変えつつあります。",
+    "model_answers": [
+      "Disruptive technology is changing the rules."
+    ],
+    "expressions": [
+      {
+        "phrase": "disruptive",
+        "explanation": "破壊的な"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-038",
+    "category": "finance_accounting",
+    "jp_text": "顧客獲得費用が高すぎます。",
+    "model_answers": [
+      "Customer acquisition costs are too high."
+    ],
+    "expressions": [
+      {
+        "phrase": "acquisition cost",
+        "explanation": "獲得費用"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-038",
+    "category": "networking_career",
+    "jp_text": "欧州にいるうちに、各地を回りたいです。",
+    "model_answers": [
+      "I want to see as much of Europe as I can while I'm here."
+    ],
+    "expressions": [
+      {
+        "phrase": "as much as I can",
+        "explanation": "できるだけ"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-038",
+    "category": "sustainability",
+    "jp_text": "途上国に同じ負担を求めるのは難しいです。",
+    "model_answers": [
+      "It's hard to ask developing countries to carry the same burden."
+    ],
+    "expressions": [
+      {
+        "phrase": "carry a burden",
+        "explanation": "負担を負う"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-038",
+    "category": "sports_business",
+    "jp_text": "スター選手の加入で、注目が集まりました。",
+    "model_answers": [
+      "Signing a star player drew a lot of attention."
+    ],
+    "expressions": [
+      {
+        "phrase": "sign",
+        "explanation": "獲得する"
+      },
+      {
+        "phrase": "draw attention",
+        "explanation": "注目を集める"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-038",
+    "category": "urban_development",
+    "jp_text": "担い手が高齢化しています。",
+    "model_answers": [
+      "The people running these activities are getting older."
+    ],
+    "expressions": [
+      {
+        "phrase": "run",
+        "explanation": "運営する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-039",
+    "category": "biz_communication",
+    "jp_text": "少し聞き取れなかったので、チャットに書いていただけますか。",
+    "model_answers": [
+      "I didn't quite catch that. Could you put it in the chat?"
+    ],
+    "expressions": [
+      {
+        "phrase": "didn't quite catch",
+        "explanation": "うまく聞き取れなかった"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-039",
+    "category": "consulting_client",
+    "jp_text": "ご協力いただいた皆様に感謝申し上げます。",
+    "model_answers": [
+      "We're very grateful to everyone who helped us."
+    ],
+    "expressions": [
+      {
+        "phrase": "be grateful to",
+        "explanation": "〜に感謝する"
+      }
+    ]
+  },
+  {
+    "id": "project-management-039",
+    "category": "project_management",
+    "jp_text": "想定外の事態が起きました。",
+    "model_answers": [
+      "Something unexpected has come up."
+    ],
+    "expressions": [
+      {
+        "phrase": "come up",
+        "explanation": "発生する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-039",
+    "category": "team_leadership",
+    "jp_text": "目的さえ共有できれば、やり方は任せます。",
+    "model_answers": [
+      "As long as we agree on the goal, I'll leave the how to you."
+    ],
+    "expressions": [
+      {
+        "phrase": "As long as",
+        "explanation": "〜である限り"
+      },
+      {
+        "phrase": "leave ... to",
+        "explanation": "任せる"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-039",
+    "category": "strategy_marketing",
+    "jp_text": "AIの導入は、もはや選択肢ではありません。",
+    "model_answers": [
+      "Adopting AI is no longer optional."
+    ],
+    "expressions": [
+      {
+        "phrase": "no longer",
+        "explanation": "もはや〜ない"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-039",
+    "category": "finance_accounting",
+    "jp_text": "利益の質に疑問があります。",
+    "model_answers": [
+      "I have doubts about the quality of the earnings."
+    ],
+    "expressions": [
+      {
+        "phrase": "earnings",
+        "explanation": "利益"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-039",
+    "category": "networking_career",
+    "jp_text": "次の休暇は、どこかへ行かれますか。",
+    "model_answers": [
+      "Are you going anywhere over the break?"
+    ],
+    "expressions": [
+      {
+        "phrase": "over the break",
+        "explanation": "休暇中に"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-039",
+    "category": "sustainability",
+    "jp_text": "業界全体で協力しないと、解決できません。",
+    "model_answers": [
+      "It can't be solved unless the whole industry works together."
+    ],
+    "expressions": [
+      {
+        "phrase": "unless",
+        "explanation": "〜しない限り"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-039",
+    "category": "sports_business",
+    "jp_text": "人気を一過性で終わらせたくありません。",
+    "model_answers": [
+      "We don't want the popularity to be a passing fad."
+    ],
+    "expressions": [
+      {
+        "phrase": "passing fad",
+        "explanation": "一時の流行"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-039",
+    "category": "urban_development",
+    "jp_text": "愛着を持つ人が、まちを支えます。",
+    "model_answers": [
+      "It's people who care about a place who keep it going."
+    ],
+    "expressions": [
+      {
+        "phrase": "care about",
+        "explanation": "愛着を持つ"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-040",
+    "category": "biz_communication",
+    "jp_text": "時間になりましたので、始めましょうか。",
+    "model_answers": [
+      "It's time, so shall we get started?"
+    ],
+    "expressions": [
+      {
+        "phrase": "get started",
+        "explanation": "始める"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-040",
+    "category": "consulting_client",
+    "jp_text": "担当者の負担が過大にならないよう配慮します。",
+    "model_answers": [
+      "We'll be mindful not to overburden your team."
+    ],
+    "expressions": [
+      {
+        "phrase": "be mindful",
+        "explanation": "配慮する"
+      },
+      {
+        "phrase": "overburden",
+        "explanation": "負担をかけすぎる"
+      }
+    ]
+  },
+  {
+    "id": "project-management-040",
+    "category": "project_management",
+    "jp_text": "状況がわかり次第、すぐに報告します。",
+    "model_answers": [
+      "I'll report back as soon as I know more."
+    ],
+    "expressions": [
+      {
+        "phrase": "report back",
+        "explanation": "報告する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-040",
+    "category": "team_leadership",
+    "jp_text": "それは、あなたにとってよい経験になるはずです。",
+    "model_answers": [
+      "That should be a valuable experience for you."
+    ],
+    "expressions": [
+      {
+        "phrase": "should",
+        "explanation": "〜のはずだ"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-040",
+    "category": "strategy_marketing",
+    "jp_text": "まず試作品を作り、反応を見ます。",
+    "model_answers": [
+      "We'll build a prototype first and see how people respond."
+    ],
+    "expressions": [
+      {
+        "phrase": "prototype",
+        "explanation": "試作品"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-040",
+    "category": "finance_accounting",
+    "jp_text": "外部資金に頼らず、成長できます。",
+    "model_answers": [
+      "We can grow without relying on outside funding."
+    ],
+    "expressions": [
+      {
+        "phrase": "rely on",
+        "explanation": "頼る"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-040",
+    "category": "networking_career",
+    "jp_text": "日本ではラグビー観戦が人気です。",
+    "model_answers": [
+      "Watching rugby is popular in Japan."
+    ],
+    "expressions": [
+      {
+        "phrase": "be popular",
+        "explanation": "人気がある"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-040",
+    "category": "sustainability",
+    "jp_text": "競合と手を組む場面も出てきます。",
+    "model_answers": [
+      "There are times when you need to team up with competitors."
+    ],
+    "expressions": [
+      {
+        "phrase": "team up with",
+        "explanation": "手を組む"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-040",
+    "category": "sports_business",
+    "jp_text": "観戦だけでなく、参加する人も増やします。",
+    "model_answers": [
+      "We want to grow participation, not just viewership."
+    ],
+    "expressions": [
+      {
+        "phrase": "participation",
+        "explanation": "参加者"
+      },
+      {
+        "phrase": "viewership",
+        "explanation": "視聴者"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-040",
+    "category": "urban_development",
+    "jp_text": "短期の集客より、日常の利用を重視します。",
+    "model_answers": [
+      "We value everyday use over short-term crowds."
+    ],
+    "expressions": [
+      {
+        "phrase": "value A over B",
+        "explanation": "BよりAを重視する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-041",
+    "category": "biz_communication",
+    "jp_text": "あと数人、入室を待ちましょう。",
+    "model_answers": [
+      "Let's give it another minute for a few more people to join."
+    ],
+    "expressions": [
+      {
+        "phrase": "give it a minute",
+        "explanation": "少し待つ"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-041",
+    "category": "consulting_client",
+    "jp_text": "情報は厳重に管理いたします。",
+    "model_answers": [
+      "We'll handle your information with strict confidentiality."
+    ],
+    "expressions": [
+      {
+        "phrase": "confidentiality",
+        "explanation": "機密保持"
+      }
+    ]
+  },
+  {
+    "id": "project-management-041",
+    "category": "project_management",
+    "jp_text": "念のため、関係部署にも確認しておきます。",
+    "model_answers": [
+      "I'll check with the other teams, just to be safe."
+    ],
+    "expressions": [
+      {
+        "phrase": "just to be safe",
+        "explanation": "念のため"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-041",
+    "category": "team_leadership",
+    "jp_text": "会議の進行を、次回はお願いできますか。",
+    "model_answers": [
+      "Could you chair the meeting next time?"
+    ],
+    "expressions": [
+      {
+        "phrase": "chair",
+        "explanation": "進行役を務める"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-041",
+    "category": "strategy_marketing",
+    "jp_text": "撤退の基準を先に決めておくべきです。",
+    "model_answers": [
+      "We should set exit criteria in advance."
+    ],
+    "expressions": [
+      {
+        "phrase": "exit criteria",
+        "explanation": "撤退基準"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-041",
+    "category": "finance_accounting",
+    "jp_text": "出資比率は、どうお考えですか。",
+    "model_answers": [
+      "What ownership stake do you have in mind?"
+    ],
+    "expressions": [
+      {
+        "phrase": "stake",
+        "explanation": "出資持分"
+      },
+      {
+        "phrase": "have in mind",
+        "explanation": "考えている"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-041",
+    "category": "networking_career",
+    "jp_text": "お仕事で一番やりがいを感じるのはどこですか。",
+    "model_answers": [
+      "What do you find most rewarding about your job?"
+    ],
+    "expressions": [
+      {
+        "phrase": "rewarding",
+        "explanation": "やりがいのある"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-041",
+    "category": "sustainability",
+    "jp_text": "環境対応が、採用にも影響しています。",
+    "model_answers": [
+      "A company's environmental stance now affects recruitment."
+    ],
+    "expressions": [
+      {
+        "phrase": "stance",
+        "explanation": "姿勢"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-041",
+    "category": "sports_business",
+    "jp_text": "リーグが一括で権利を管理しています。",
+    "model_answers": [
+      "The league manages the rights centrally."
+    ],
+    "expressions": [
+      {
+        "phrase": "centrally",
+        "explanation": "一括で"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-041",
+    "category": "urban_development",
+    "jp_text": "計画は立派でも、実行されないことがあります。",
+    "model_answers": [
+      "Even a fine plan sometimes never gets carried out."
+    ],
+    "expressions": [
+      {
+        "phrase": "carry out",
+        "explanation": "実行する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-042",
+    "category": "biz_communication",
+    "jp_text": "残り5分ですので、次のアクションを確認します。",
+    "model_answers": [
+      "We have five minutes left, so let's go over next steps."
+    ],
+    "expressions": [
+      {
+        "phrase": "go over",
+        "explanation": "確認する"
+      },
+      {
+        "phrase": "next steps",
+        "explanation": "今後の対応"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-042",
+    "category": "consulting_client",
+    "jp_text": "実は、その前に解くべき問いがあると思います。",
+    "model_answers": [
+      "Actually, I think there's a question we need to answer first."
+    ],
+    "expressions": [
+      {
+        "phrase": "question to answer",
+        "explanation": "解くべき問い"
+      }
+    ]
+  },
+  {
+    "id": "project-management-042",
+    "category": "project_management",
+    "jp_text": "資料の版管理に気をつけてください。",
+    "model_answers": [
+      "Please be careful with version control on the files."
+    ],
+    "expressions": [
+      {
+        "phrase": "version control",
+        "explanation": "版管理"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-042",
+    "category": "team_leadership",
+    "jp_text": "どんな支援があれば、動きやすくなりますか。",
+    "model_answers": [
+      "What kind of support would make things easier for you?"
+    ],
+    "expressions": [
+      {
+        "phrase": "make ... easier",
+        "explanation": "〜を楽にする"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-042",
+    "category": "strategy_marketing",
+    "jp_text": "過去の成功体験が、足かせになっています。",
+    "model_answers": [
+      "Past success is holding us back."
+    ],
+    "expressions": [
+      {
+        "phrase": "hold back",
+        "explanation": "足を引っ張る"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-042",
+    "category": "finance_accounting",
+    "jp_text": "条件次第では、追加出資も検討します。",
+    "model_answers": [
+      "Depending on the terms, we may consider investing more."
+    ],
+    "expressions": [
+      {
+        "phrase": "Depending on",
+        "explanation": "〜次第で"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-042",
+    "category": "networking_career",
+    "jp_text": "逆に、難しいと感じる点は何ですか。",
+    "model_answers": [
+      "And what do you find most challenging?"
+    ],
+    "expressions": [
+      {
+        "phrase": "challenging",
+        "explanation": "難しい"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-042",
+    "category": "sustainability",
+    "jp_text": "資金の流れが、変わりつつあります。",
+    "model_answers": [
+      "The flow of money is changing."
+    ],
+    "expressions": [
+      {
+        "phrase": "flow",
+        "explanation": "流れ"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-042",
+    "category": "sports_business",
+    "jp_text": "収益の分配方法で、クラブ間の意見が割れています。",
+    "model_answers": [
+      "Clubs disagree over how revenue should be shared."
+    ],
+    "expressions": [
+      {
+        "phrase": "disagree over",
+        "explanation": "〜で意見が割れる"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-042",
+    "category": "urban_development",
+    "jp_text": "10年後、この地区はどうなっていてほしいですか。",
+    "model_answers": [
+      "What would you like this district to look like in ten years?"
+    ],
+    "expressions": [
+      {
+        "phrase": "district",
+        "explanation": "地区"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-043",
+    "category": "biz_communication",
+    "jp_text": "延長しても大丈夫な方はいらっしゃいますか。",
+    "model_answers": [
+      "Is anyone able to stay a few minutes over?"
+    ],
+    "expressions": [
+      {
+        "phrase": "stay over",
+        "explanation": "時間を超えて残る"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-043",
+    "category": "consulting_client",
+    "jp_text": "次の一手を一緒に考えさせてください。",
+    "model_answers": [
+      "Let us work out the next move together with you."
+    ],
+    "expressions": [
+      {
+        "phrase": "work out",
+        "explanation": "考え出す"
+      }
+    ]
+  },
+  {
+    "id": "project-management-043",
+    "category": "project_management",
+    "jp_text": "この会議、本当に必要でしょうか。",
+    "model_answers": [
+      "Do we really need this meeting?"
+    ],
+    "expressions": [
+      {
+        "phrase": "really need",
+        "explanation": "本当に必要とする"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-043",
+    "category": "team_leadership",
+    "jp_text": "あなたの貢献は、ちゃんと見ています。",
+    "model_answers": [
+      "Your contribution hasn't gone unnoticed."
+    ],
+    "expressions": [
+      {
+        "phrase": "go unnoticed",
+        "explanation": "気づかれない"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-043",
+    "category": "strategy_marketing",
+    "jp_text": "選択と集中が必要な局面です。",
+    "model_answers": [
+      "It's time to make choices and focus our resources."
+    ],
+    "expressions": [
+      {
+        "phrase": "focus resources",
+        "explanation": "資源を集中する"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-043",
+    "category": "finance_accounting",
+    "jp_text": "デューデリジェンスで、問題が見つかりました。",
+    "model_answers": [
+      "Due diligence turned up a problem."
+    ],
+    "expressions": [
+      {
+        "phrase": "turn up",
+        "explanation": "見つかる"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-043",
+    "category": "networking_career",
+    "jp_text": "後輩にアドバイスするとしたら、何と言いますか。",
+    "model_answers": [
+      "What advice would you give someone starting out?"
+    ],
+    "expressions": [
+      {
+        "phrase": "start out",
+        "explanation": "駆け出す"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-043",
+    "category": "sustainability",
+    "jp_text": "基準が乱立していて、企業は混乱しています。",
+    "model_answers": [
+      "There are so many competing standards that companies are confused."
+    ],
+    "expressions": [
+      {
+        "phrase": "competing",
+        "explanation": "競合する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-043",
+    "category": "sports_business",
+    "jp_text": "ラグビーの国際大会を、成長の起点にできます。",
+    "model_answers": [
+      "A major rugby tournament could be a springboard for growth."
+    ],
+    "expressions": [
+      {
+        "phrase": "springboard",
+        "explanation": "跳躍台"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-043",
+    "category": "urban_development",
+    "jp_text": "小さな成功を積み重ねましょう。",
+    "model_answers": [
+      "Let's build on small wins."
+    ],
+    "expressions": [
+      {
+        "phrase": "build on",
+        "explanation": "積み上げる"
+      },
+      {
+        "phrase": "small win",
+        "explanation": "小さな成功"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-044",
+    "category": "biz_communication",
+    "jp_text": "今回はご一緒できず残念ですが、資料は拝見します。",
+    "model_answers": [
+      "I'm sorry I can't join this time, but I'll go through the materials."
+    ],
+    "expressions": [
+      {
+        "phrase": "go through",
+        "explanation": "目を通す"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-044",
+    "category": "consulting_client",
+    "jp_text": "数字だけでは、現場は動きません。",
+    "model_answers": [
+      "Numbers alone won't get people on the ground to act."
+    ],
+    "expressions": [
+      {
+        "phrase": "get someone to",
+        "explanation": "人に〜させる"
+      }
+    ]
+  },
+  {
+    "id": "project-management-044",
+    "category": "project_management",
+    "jp_text": "会議は25分で終わらせましょう。",
+    "model_answers": [
+      "Let's keep the meeting to twenty-five minutes."
+    ],
+    "expressions": [
+      {
+        "phrase": "keep ... to",
+        "explanation": "〜に収める"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-044",
+    "category": "team_leadership",
+    "jp_text": "厳しいことを言いますが、準備が足りていません。",
+    "model_answers": [
+      "This may sound harsh, but you weren't prepared enough."
+    ],
+    "expressions": [
+      {
+        "phrase": "harsh",
+        "explanation": "厳しい"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-044",
+    "category": "strategy_marketing",
+    "jp_text": "顧客の声が、商品改良につながりました。",
+    "model_answers": [
+      "Customer feedback led to product improvements."
+    ],
+    "expressions": [
+      {
+        "phrase": "lead to",
+        "explanation": "〜につながる"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-044",
+    "category": "finance_accounting",
+    "jp_text": "簿価と時価には、大きな差があります。",
+    "model_answers": [
+      "There's a big gap between book value and market value."
+    ],
+    "expressions": [
+      {
+        "phrase": "book value",
+        "explanation": "簿価"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-044",
+    "category": "networking_career",
+    "jp_text": "一緒にランチでもいかがですか。",
+    "model_answers": [
+      "Would you like to grab lunch together?"
+    ],
+    "expressions": [
+      {
+        "phrase": "grab lunch",
+        "explanation": "軽くランチする"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-044",
+    "category": "sustainability",
+    "jp_text": "反発の動きも、無視できません。",
+    "model_answers": [
+      "We can't ignore the backlash either."
+    ],
+    "expressions": [
+      {
+        "phrase": "backlash",
+        "explanation": "反発"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-044",
+    "category": "sports_business",
+    "jp_text": "遠征費の負担が、地方クラブには重いです。",
+    "model_answers": [
+      "Travel costs weigh heavily on regional clubs."
+    ],
+    "expressions": [
+      {
+        "phrase": "weigh heavily on",
+        "explanation": "重くのしかかる"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-044",
+    "category": "urban_development",
+    "jp_text": "規制の緩和が、呼び水になりました。",
+    "model_answers": [
+      "Relaxing the rules got things moving."
+    ],
+    "expressions": [
+      {
+        "phrase": "get things moving",
+        "explanation": "物事を動かす"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-045",
+    "category": "biz_communication",
+    "jp_text": "結論だけ先にお伝えします。",
+    "model_answers": [
+      "Let me give you the bottom line first."
+    ],
+    "expressions": [
+      {
+        "phrase": "bottom line",
+        "explanation": "結論"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-045",
+    "category": "consulting_client",
+    "jp_text": "抵抗が出ることは、織り込んでおくべきです。",
+    "model_answers": [
+      "You should factor in some resistance."
+    ],
+    "expressions": [
+      {
+        "phrase": "factor in",
+        "explanation": "織り込む"
+      }
+    ]
+  },
+  {
+    "id": "project-management-045",
+    "category": "project_management",
+    "jp_text": "論点がずれてきたので、戻しましょう。",
+    "model_answers": [
+      "We're drifting off topic, so let's get back on track."
+    ],
+    "expressions": [
+      {
+        "phrase": "drift off topic",
+        "explanation": "話がそれる"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-045",
+    "category": "team_leadership",
+    "jp_text": "方針が変わった理由を、丁寧に伝えます。",
+    "model_answers": [
+      "I'll take the time to explain why the direction changed."
+    ],
+    "expressions": [
+      {
+        "phrase": "take the time to",
+        "explanation": "時間をかけて〜する"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-045",
+    "category": "strategy_marketing",
+    "jp_text": "この層には、まだ開拓の余地があります。",
+    "model_answers": [
+      "This segment still has untapped potential."
+    ],
+    "expressions": [
+      {
+        "phrase": "untapped",
+        "explanation": "未開拓の"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-045",
+    "category": "finance_accounting",
+    "jp_text": "四半期の数字に一喜一憂すべきではありません。",
+    "model_answers": [
+      "We shouldn't overreact to quarterly numbers."
+    ],
+    "expressions": [
+      {
+        "phrase": "overreact",
+        "explanation": "過剰反応する"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-045",
+    "category": "networking_career",
+    "jp_text": "今度、日本人の同級生も紹介します。",
+    "model_answers": [
+      "I'll introduce you to some Japanese classmates next time."
+    ],
+    "expressions": [
+      {
+        "phrase": "introduce A to B",
+        "explanation": "AをBに紹介する"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-045",
+    "category": "sustainability",
+    "jp_text": "それでも、長期の方向性は変わらないと見ています。",
+    "model_answers": [
+      "Even so, I don't think the long-term direction will change."
+    ],
+    "expressions": [
+      {
+        "phrase": "Even so",
+        "explanation": "それでも"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-045",
+    "category": "sports_business",
+    "jp_text": "試合の短縮化が議論されています。",
+    "model_answers": [
+      "There's talk of making matches shorter."
+    ],
+    "expressions": [
+      {
+        "phrase": "There's talk of",
+        "explanation": "〜の議論がある"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-045",
+    "category": "urban_development",
+    "jp_text": "土地の権利関係が複雑です。",
+    "model_answers": [
+      "The land ownership is complicated."
+    ],
+    "expressions": [
+      {
+        "phrase": "land ownership",
+        "explanation": "土地所有"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-046",
+    "category": "biz_communication",
+    "jp_text": "長文になってしまい、すみません。",
+    "model_answers": [
+      "Sorry for the long message."
+    ],
+    "expressions": [
+      {
+        "phrase": "message",
+        "explanation": "文面"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-046",
+    "category": "consulting_client",
+    "jp_text": "成功の定義を、最初に決めておきませんか。",
+    "model_answers": [
+      "Why don't we agree on what success looks like at the outset?"
+    ],
+    "expressions": [
+      {
+        "phrase": "what success looks like",
+        "explanation": "成功の姿"
+      },
+      {
+        "phrase": "at the outset",
+        "explanation": "最初に"
+      }
+    ]
+  },
+  {
+    "id": "project-management-046",
+    "category": "project_management",
+    "jp_text": "それは今回の対象外とします。",
+    "model_answers": [
+      "We'll treat that as out of scope this time."
+    ],
+    "expressions": [
+      {
+        "phrase": "out of scope",
+        "explanation": "対象外"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-046",
+    "category": "team_leadership",
+    "jp_text": "リーダーが迷うと、現場も迷います。",
+    "model_answers": [
+      "When leaders waver, so does the team."
+    ],
+    "expressions": [
+      {
+        "phrase": "waver",
+        "explanation": "迷う"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-046",
+    "category": "strategy_marketing",
+    "jp_text": "売上は伸びましたが、利益率は下がりました。",
+    "model_answers": [
+      "Sales grew, but margins shrank."
+    ],
+    "expressions": [
+      {
+        "phrase": "margin",
+        "explanation": "利益率"
+      },
+      {
+        "phrase": "shrink",
+        "explanation": "縮む"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-046",
+    "category": "finance_accounting",
+    "jp_text": "監査の指摘に対応する必要があります。",
+    "model_answers": [
+      "We need to address the auditors' findings."
+    ],
+    "expressions": [
+      {
+        "phrase": "address",
+        "explanation": "対処する"
+      },
+      {
+        "phrase": "findings",
+        "explanation": "指摘事項"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-046",
+    "category": "networking_career",
+    "jp_text": "推薦状をお願いできないでしょうか。",
+    "model_answers": [
+      "Would you be willing to write me a reference?"
+    ],
+    "expressions": [
+      {
+        "phrase": "reference",
+        "explanation": "推薦状"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-046",
+    "category": "sustainability",
+    "jp_text": "現場で続けられる取り組みでなければ意味がありません。",
+    "model_answers": [
+      "It's pointless unless people can keep it up in practice."
+    ],
+    "expressions": [
+      {
+        "phrase": "keep up",
+        "explanation": "続ける"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-046",
+    "category": "sports_business",
+    "jp_text": "短い動画が、入り口になっています。",
+    "model_answers": [
+      "Short videos have become the gateway."
+    ],
+    "expressions": [
+      {
+        "phrase": "gateway",
+        "explanation": "入り口"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-046",
+    "category": "urban_development",
+    "jp_text": "公共施設を統合して、数を減らします。",
+    "model_answers": [
+      "We'll merge public facilities and reduce their number."
+    ],
+    "expressions": [
+      {
+        "phrase": "merge",
+        "explanation": "統合する"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-047",
+    "category": "biz_communication",
+    "jp_text": "ご不明な点があれば、遠慮なくお知らせください。",
+    "model_answers": [
+      "Please don't hesitate to reach out if you have any questions."
+    ],
+    "expressions": [
+      {
+        "phrase": "reach out",
+        "explanation": "連絡する"
+      },
+      {
+        "phrase": "don't hesitate to",
+        "explanation": "遠慮なく〜する"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-047",
+    "category": "consulting_client",
+    "jp_text": "継続するかどうかの判断基準を設けましょう。",
+    "model_answers": [
+      "Let's set clear criteria for whether to continue."
+    ],
+    "expressions": [
+      {
+        "phrase": "criteria",
+        "explanation": "判断基準"
+      }
+    ]
+  },
+  {
+    "id": "project-management-047",
+    "category": "project_management",
+    "jp_text": "いったん保留にして、来週また議論しましょう。",
+    "model_answers": [
+      "Let's park it for now and revisit it next week."
+    ],
+    "expressions": [
+      {
+        "phrase": "park",
+        "explanation": "保留する"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-047",
+    "category": "team_leadership",
+    "jp_text": "まずは私がやって見せます。",
+    "model_answers": [
+      "Let me show you how it's done first."
+    ],
+    "expressions": [
+      {
+        "phrase": "how it's done",
+        "explanation": "やり方"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-047",
+    "category": "strategy_marketing",
+    "jp_text": "勝てる場所を選びましょう。",
+    "model_answers": [
+      "Let's pick a battle we can win."
+    ],
+    "expressions": [
+      {
+        "phrase": "pick a battle",
+        "explanation": "戦う場を選ぶ"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-047",
+    "category": "finance_accounting",
+    "jp_text": "価格転嫁が追いついていません。",
+    "model_answers": [
+      "Price increases haven't kept pace with costs."
+    ],
+    "expressions": [
+      {
+        "phrase": "keep pace with",
+        "explanation": "〜に追いつく"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-047",
+    "category": "networking_career",
+    "jp_text": "お返事がなくても、気にしないでください。",
+    "model_answers": [
+      "No worries at all if you're too busy to reply."
+    ],
+    "expressions": [
+      {
+        "phrase": "No worries",
+        "explanation": "気にしないで"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-047",
+    "category": "sustainability",
+    "jp_text": "できることから始めるのが現実的です。",
+    "model_answers": [
+      "It's realistic to start with what you can do now."
+    ],
+    "expressions": [
+      {
+        "phrase": "start with",
+        "explanation": "〜から始める"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-047",
+    "category": "sports_business",
+    "jp_text": "熱心なファンと、初心者の両方を大切にします。",
+    "model_answers": [
+      "We'll cater to both die-hard fans and newcomers."
+    ],
+    "expressions": [
+      {
+        "phrase": "cater to",
+        "explanation": "応える"
+      },
+      {
+        "phrase": "die-hard",
+        "explanation": "熱心な"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-047",
+    "category": "urban_development",
+    "jp_text": "緑地は、夏の暑さを和らげます。",
+    "model_answers": [
+      "Green spaces help take the edge off summer heat."
+    ],
+    "expressions": [
+      {
+        "phrase": "take the edge off",
+        "explanation": "和らげる"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-048",
+    "category": "biz_communication",
+    "jp_text": "本件はいったんクローズとさせてください。",
+    "model_answers": [
+      "I'd like to consider this matter closed for now."
+    ],
+    "expressions": [
+      {
+        "phrase": "for now",
+        "explanation": "いったん"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-048",
+    "category": "consulting_client",
+    "jp_text": "本件は、私が責任を持って対応します。",
+    "model_answers": [
+      "I'll take full responsibility for this."
+    ],
+    "expressions": [
+      {
+        "phrase": "take responsibility",
+        "explanation": "責任を持つ"
+      }
+    ]
+  },
+  {
+    "id": "project-management-048",
+    "category": "project_management",
+    "jp_text": "決めるのに必要な情報は揃っていますか。",
+    "model_answers": [
+      "Do we have everything we need to make a call?"
+    ],
+    "expressions": [
+      {
+        "phrase": "make a call",
+        "explanation": "判断を下す"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-048",
+    "category": "team_leadership",
+    "jp_text": "多様な背景の人がいるからこそ、強いチームになります。",
+    "model_answers": [
+      "It's the mix of backgrounds that makes the team strong."
+    ],
+    "expressions": [
+      {
+        "phrase": "It's A that",
+        "explanation": "Aこそが〜だ"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-048",
+    "category": "strategy_marketing",
+    "jp_text": "他社が真似しにくい仕組みを作ります。",
+    "model_answers": [
+      "We'll build something that's hard for others to copy."
+    ],
+    "expressions": [
+      {
+        "phrase": "hard to copy",
+        "explanation": "模倣しにくい"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-048",
+    "category": "finance_accounting",
+    "jp_text": "人件費の上昇は避けられません。",
+    "model_answers": [
+      "Higher labour costs are unavoidable."
+    ],
+    "expressions": [
+      {
+        "phrase": "labour costs",
+        "explanation": "人件費"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-048",
+    "category": "networking_career",
+    "jp_text": "ご活躍をお祈りしています。",
+    "model_answers": [
+      "I wish you every success."
+    ],
+    "expressions": [
+      {
+        "phrase": "every success",
+        "explanation": "ご成功"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-048",
+    "category": "sustainability",
+    "jp_text": "第三者の認証を取得しました。",
+    "model_answers": [
+      "We've obtained third-party certification."
+    ],
+    "expressions": [
+      {
+        "phrase": "certification",
+        "explanation": "認証"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-048",
+    "category": "sports_business",
+    "jp_text": "勝つことと稼ぐことは、切り離せません。",
+    "model_answers": [
+      "Winning and making money can't be separated."
+    ],
+    "expressions": [
+      {
+        "phrase": "separate",
+        "explanation": "切り離す"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-048",
+    "category": "urban_development",
+    "jp_text": "自転車の専用レーンを増やすべきです。",
+    "model_answers": [
+      "We should add more dedicated cycle lanes."
+    ],
+    "expressions": [
+      {
+        "phrase": "dedicated",
+        "explanation": "専用の"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-049",
+    "category": "biz_communication",
+    "jp_text": "先方には、私から一報入れておきます。",
+    "model_answers": [
+      "I'll give them a heads-up."
+    ],
+    "expressions": [
+      {
+        "phrase": "heads-up",
+        "explanation": "事前の一報"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-049",
+    "category": "consulting_client",
+    "jp_text": "できることと、できないことを明確にさせてください。",
+    "model_answers": [
+      "Let me be clear about what we can and cannot do."
+    ],
+    "expressions": [
+      {
+        "phrase": "be clear about",
+        "explanation": "〜を明確にする"
+      }
+    ]
+  },
+  {
+    "id": "project-management-049",
+    "category": "project_management",
+    "jp_text": "ここで方針を決めてしまいましょう。",
+    "model_answers": [
+      "Let's settle on a direction now."
+    ],
+    "expressions": [
+      {
+        "phrase": "settle on",
+        "explanation": "決める"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-049",
+    "category": "team_leadership",
+    "jp_text": "あなたなら、きっとできます。",
+    "model_answers": [
+      "I'm confident you can do it."
+    ],
+    "expressions": [
+      {
+        "phrase": "be confident",
+        "explanation": "確信している"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-049",
+    "category": "strategy_marketing",
+    "jp_text": "3年後のありたい姿から逆算しましょう。",
+    "model_answers": [
+      "Let's work backwards from where we want to be in three years."
+    ],
+    "expressions": [
+      {
+        "phrase": "work backwards",
+        "explanation": "逆算する"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-049",
+    "category": "finance_accounting",
+    "jp_text": "規模が大きくなれば、利益は出ます。",
+    "model_answers": [
+      "It'll become profitable once it reaches scale."
+    ],
+    "expressions": [
+      {
+        "phrase": "reach scale",
+        "explanation": "十分な規模になる"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-049",
+    "category": "networking_career",
+    "jp_text": "卒業しても、連絡を取り合いましょう。",
+    "model_answers": [
+      "Let's stay in touch after we graduate."
+    ],
+    "expressions": [
+      {
+        "phrase": "stay in touch",
+        "explanation": "連絡を取り合う"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-049",
+    "category": "sustainability",
+    "jp_text": "成果を過大に見せないよう、注意しています。",
+    "model_answers": [
+      "We're careful not to overstate our progress."
+    ],
+    "expressions": [
+      {
+        "phrase": "overstate",
+        "explanation": "誇張する"
+      }
+    ]
+  },
+  {
+    "id": "sports-business-049",
+    "category": "sports_business",
+    "jp_text": "スポーツには、人をつなぐ力があります。",
+    "model_answers": [
+      "Sport has the power to bring people together."
+    ],
+    "expressions": [
+      {
+        "phrase": "bring together",
+        "explanation": "結びつける"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-049",
+    "category": "urban_development",
+    "jp_text": "郊外への拡大は、もう限界です。",
+    "model_answers": [
+      "Suburban sprawl has reached its limit."
+    ],
+    "expressions": [
+      {
+        "phrase": "sprawl",
+        "explanation": "無秩序な拡大"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-050",
+    "category": "biz_communication",
+    "jp_text": "その日は終日ふさがっています。",
+    "model_answers": [
+      "I'm booked all day.",
+      "My calendar is full that day."
+    ],
+    "expressions": [
+      {
+        "phrase": "be booked",
+        "explanation": "予定が埋まっている"
+      }
+    ]
+  },
+  {
+    "id": "consulting-client-050",
+    "category": "consulting_client",
+    "jp_text": "引き続き、よろしくお願いいたします。",
+    "model_answers": [
+      "We look forward to continuing to work with you."
+    ],
+    "expressions": [
+      {
+        "phrase": "look forward to -ing",
+        "explanation": "〜を楽しみにする"
+      }
+    ]
+  },
+  {
+    "id": "project-management-050",
+    "category": "project_management",
+    "jp_text": "皆さんのおかげで、無事に納品できました。",
+    "model_answers": [
+      "Thanks to all of you, we delivered without a hitch."
+    ],
+    "expressions": [
+      {
+        "phrase": "without a hitch",
+        "explanation": "滞りなく"
+      }
+    ]
+  },
+  {
+    "id": "team-leadership-050",
+    "category": "team_leadership",
+    "jp_text": "一緒に働けて、本当に勉強になりました。",
+    "model_answers": [
+      "I've learned a great deal from working with you."
+    ],
+    "expressions": [
+      {
+        "phrase": "a great deal",
+        "explanation": "大いに"
+      }
+    ]
+  },
+  {
+    "id": "strategy-marketing-050",
+    "category": "strategy_marketing",
+    "jp_text": "結局のところ、信頼が最大の資産です。",
+    "model_answers": [
+      "At the end of the day, trust is our greatest asset."
+    ],
+    "expressions": [
+      {
+        "phrase": "At the end of the day",
+        "explanation": "結局のところ"
+      }
+    ]
+  },
+  {
+    "id": "finance-accounting-050",
+    "category": "finance_accounting",
+    "jp_text": "お金の流れを追えば、実態が見えます。",
+    "model_answers": [
+      "If you follow the money, you'll see what's really going on."
+    ],
+    "expressions": [
+      {
+        "phrase": "follow the money",
+        "explanation": "資金の流れを追う"
+      }
+    ]
+  },
+  {
+    "id": "networking-career-050",
+    "category": "networking_career",
+    "jp_text": "またどこかでお会いしましょう。",
+    "model_answers": [
+      "I'm sure our paths will cross again."
+    ],
+    "expressions": [
+      {
+        "phrase": "paths cross",
+        "explanation": "また出会う"
+      }
+    ]
+  },
+  {
+    "id": "sustainability-050",
+    "category": "sustainability",
+    "jp_text": "次の世代に、負担を残したくありません。",
+    "model_answers": [
+      "We don't want to leave the burden to the next generation."
+    ],
+    "expressions": [
+      {
+        "phrase": "leave A to B",
+        "explanation": "AをBに残す"
+      }
+    ]
+  },
+  {
+    "id": "urban-development-050",
+    "category": "urban_development",
+    "jp_text": "まちの価値は、そこで過ごす時間で決まります。",
+    "model_answers": [
+      "A city's worth is measured by the time people choose to spend there."
+    ],
+    "expressions": [
+      {
+        "phrase": "worth",
+        "explanation": "価値"
+      }
+    ]
+  },
+  {
+    "id": "biz-communication-051",
+    "category": "biz_communication",
+    "jp_text": "日程が決まり次第、ご連絡します。",
+    "model_answers": [
+      "I'll let you know as soon as the date is fixed."
+    ],
+    "expressions": [
+      {
+        "phrase": "as soon as",
+        "explanation": "〜し次第"
+      }
+    ]
   }
 ]
